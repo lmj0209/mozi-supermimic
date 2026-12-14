@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+.pytest_cache/
+
+# 工作产物（大文件不入库，评测 JSON 单独归档）
+outputs/
+checkpoints/
+*.onnx
+*.pt
+*.npz
+*.mp4
+*.gif
+
+# 环境与缓存
+.cache/
+uv.lock.tmp

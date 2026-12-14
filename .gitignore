@@ -16,3 +16,4 @@ checkpoints/
 # 环境与缓存
 .cache/
 uv.lock.tmp
+runtime_assets/

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-14 01:36:03",
+  "tree_joint_names": [
+    "head",
+    "right_shoulder_pitch",
+    "right_shoulder_roll",
+    "right_elbow",
+    "right_hip_pitch",
+    "right_hip_roll",
+    "right_hip_yaw",
+    "right_knee",
+    "right_ankle_pitch",
+    "right_ankle_roll",
+    "left_shoulder_pitch",
+    "left_shoulder_roll",
+    "left_elbow",
+    "left_hip_pitch",
+    "left_hip_roll",
+    "left_hip_yaw",
+    "left_knee",
+    "left_ankle_pitch",
+    "left_ankle_roll"
+  ],
+  "engines": {
+    "mujoco": "4.1.0",
+    "motrixsim": "1.0.0"
+  },
+  "drop": {
+    "passive": {
+      "trunk_z_max_diff_m": 0.009590173324228027,
+      "grav_xy_max_diff": 0.034641603122168796,
+      "z_final_mujoco": 0.09912299539724723,
+      "z_final_motrixsim": 0.09449794143438339,
+      "pass_height_001": true,
+      "pass_grav_005": true
+    },
+    "bam_hold": {
+      "trunk_z_max_diff_m": 0.004865718152288645,
+      "grav_xy_max_diff": 0.010584003289212326,
+      "z_final_mujoco": 0.20864080998096737,
+      "z_final_motrixsim": 0.20883476734161377,
+      "pass_height_001": true,
+      "pass_grav_005": true
+    }
+  },
+  "openloop": {
+    "simplified": {
+      "per_joint_rms_rad": [
+        1e-05,
+        4e-05,
+        2e-05,
+        2e-05,
+        0.00032,
+        0.00028,
+        0.0001,
+        0.00021,
+        9e-05,
+        6e-05,
+        4e-05,
+        2e-05,
+        2e-05,
+        0.00038,
+        0.00028,
+        7e-05,
+        0.00019,
+        0.00011,
+        5e-05
+      ],
+      "per_joint_max_rad": [
+        6e-05,
+        8e-05,
+        6e-05,
+        6e-05,
+        0.003,
+        0.00249,
+        0.00048,
+        0.0022,
+        0.00019,
+        0.00011,
+        8e-05,
+        6e-05,
+        6e-05,
+        0.00361,
+        0.00231,
+        0.00028,
+        0.00164,
+        0.00023,
+        8e-05
+      ],
+      "worst_joint": "left_hip_pitch",
+      "overall_rms_rad": 0.00016654326840042464,
+      "overall_max_rad": 0.003612750803268505,
+      "pass_rms_003": true,
+      "pass_max_010": true
+    },
+    "friction_model_gap_mujoco": {
+      "overall_rms_rad": 5.1670481597286964e-05,
+      "overall_max_rad": 0.002259796963875821,
+      "note": "MuJoCo exact friction vs simplified friction (no acceptance line)"
+    }
+  }
+}

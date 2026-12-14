@@ -1,0 +1,24 @@
+{
+  "description": "MOZI SuperMimic 动作清单：11 段 mozi_rl 自带重定向舞蹈。开训前提交（2026-12-14），训练期间不再改动分组。留出段不进任何训练，只用于泛化评估。",
+  "source": "mozi_rl @ db66e77, rl/tasks/supermimic/motion_reference/",
+  "train": {
+    "manifest": "train_clips.json",
+    "clips": [
+      "freestyle_dance",
+      "gouxiong_duosuomao",
+      "hiphop_dance",
+      "jazz_dance",
+      "langzi_tiqiu",
+      "popping_dance",
+      "shanshenbu",
+      "waacking_dance",
+      "yaotouhuangnao"
+    ]
+  },
+  "holdout": [
+    "tiktok",
+    "tieshankao"
+  ],
+  "rationale": "留出段选择依据：tiktok（节奏型流行舞）与 tieshankao（铁山靠，中式标志性大动作）风格差异最大，对泛化评估区分度最高；与训练段无同名/同源片段。",
+  "later_additions": "LAFAN1 低强度片段与自拍视频走 motion_retarget.py 生成后追加，同样先入清单再进训练。"
+}

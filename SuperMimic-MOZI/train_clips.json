@@ -1,0 +1,13 @@
+{
+  "clips": [
+    {"path": "rl/tasks/supermimic/motion_reference/freestyle_dance/freestyle_dance.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/gouxiong_duosuomao/gouxiong_duosuomao.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/hiphop_dance/hiphop_dance.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/jazz_dance/jazz_dance.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/langzi_tiqiu/langzi_tiqiu.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/popping_dance/popping_dance.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/shanshenbu/shanshenbu.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/waacking_dance/waacking_dance.npz"},
+    {"path": "rl/tasks/supermimic/motion_reference/yaotouhuangnao/yaotouhuangnao.npz"}
+  ]
+}

@@ -53,10 +53,56 @@ uv pip install --python .venv-motrix/Scripts/python.exe --no-deps \
   -e <MotrixLab@b59ac40>/motrix_env_motrixsim array-api-compat==1.15.0
 ```
 
+## 2026-12-14 · 关卡 A 通过：双引擎一致性验证
+
+### 结果（对照 ACCEPTANCE.md 预注册线）
+
+```text
+A1 零位落地（释放高度 0.30 m，2 s @ 250 Hz）
+  passive : trunk_z 最大差   9.59 mm (线 10 mm) PASS | grav_xy 0.0346 (线 0.05) PASS
+  bam_hold: trunk_z 最大差   4.87 mm (线 10 mm) PASS | grav_xy 0.0106 (线 0.05) PASS
+  末态：passive 趴地 z≈0.095；bam_hold 站稳 z≈0.209（两引擎一致）
+A2 执行器开环（锚定零重力，8 s，50 Hz 目标序列=hold/step±/sine）
+  简化摩擦: 全局 RMS 0.0002 rad (线 0.03) PASS | 最大 0.0036 rad (线 0.10) PASS
+           最差关节 left_hip_pitch
+  摩擦模型差距（MuJoCo 精确 vs 简化）: RMS 0.0001 rad, max 0.0023 rad
+```
+
+机器可读报告：`results/gate_a.json`（commit f7f006c）。
+
+### 关键结论
+
+1. **方案最大风险项（BAM 负载相关摩擦无法在 MotrixLab 精确重现）实测可忽略**：
+   精确式与简化式在 MuJoCo 内部对比仅差 RMS 0.0001 rad。hd1910M 的外部负载摩擦
+   系数（load_ext=0.0434）本来就小，简化式 `frictionloss ≈ 0.01195 + 0.3535·|τ_prev|`
+   足以承载主对比。核对表该条按此记录。
+2. 双引擎在开环执行器层高度一致（150 倍线值裕度）；落地被动对比的 9.59 mm 主要
+   来自接触求解差异，在线内。
+3. MotrixSim MJCF 导入器忽略 `option@integrator`/`option@ls_iterations`（有明确
+   警告），timestep 正常尊重——记入核对表。
+
+### 实现要点
+
+- `mozi_scene.py`：MjSpec 生成共享场景 XML，MuJoCo/MotrixSim 加载同一文件；
+  锚定变体删除 trunk 自由关节并抬升 0.5 m（原 MJCF trunk pos 在原点，删关节后
+  机器人沉地 9 cm 会让两引擎同时发散——E1 坑）。
+- `bam_servo.py`：BAM HD1910M 律的引擎无关移植（分级 Kp 20/16/14/10/8、电池
+  压降、限速固件环、反电动势电机方程、双摩擦模式）。
+- MotrixSim 写状态后需手动 `forward_kinematic` 再读（E2 坑）；四元数 xyzw 已用
+  非对称旋转断言验证。
+- 常数（阻尼 0.00477、armature 1.827e-3、力限幅 ±1.523 N·m）烘进共享 XML；
+  摩擦每子步运行时写（MuJoCo 写 model 数组 / MotrixSim 用 set_frictionloss_override）。
+
+### 动作清单与训练包
+
+- `motion_manifest.json` + `train_clips.json`：9 训练 / 2 留出（tiktok、tieshankao），
+  开训前提交，训练期不改分组。
+- `docs/server-training.md`：巧工 3070 服务器 runbook（环境→烟测→单动作→压测
+  13/13→多动作→带回清单→排错）。
+
 ### 待办（下一步）
 
-- [ ] `ACCEPTANCE.md` 验收线开跑前提交
-- [ ] 动作清单（11 段舞蹈分训练/留出 + LAFAN1 候选）
-- [ ] `motrixlab_mozi.py` 初版（以 `motrixlab_g1.py` 为模板）+ BAM `BamM6Hd1910MController` 移植
-- [ ] 关卡 A：零位落地 + 执行器开环双引擎对比
+- [ ] 服务器训练（用户执行，手册已交付）→ policy.onnx/policy.json 回传
+- [ ] `motrixlab_mozi.py` 完整回放环境（DirectEnv + ONNX 观测构建，等 checkpoint 联调）
+- [ ] Sim2Sim 核对表逐项证据化
 - [ ] 问组织方：任务指标口径（G1 已确认不计入本人交付）

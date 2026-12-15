@@ -1,0 +1,24 @@
+{
+  "schema": "mozi.stress/v1",
+  "onnx_sha256": "af04f359177f7918924358c3e974a78ecfba50722adf7ce2d97a65ecf781ab34",
+  "iteration": 8000,
+  "report_sha256": "b8ef5b761120f163a1f8af6687d0005b88a294258e1674601e949bdec4b0048d",
+  "scenarios": [
+    "S1_nominal_p12_24ms",
+    "S1b_fast_p12_16ms",
+    "S2_unoq_40ms_drop12",
+    "S3_hw_mismatch_slop_lowv",
+    "S3b_real_soft_legs_com",
+    "S3c_hardfloor_inertia_tilt",
+    "S3d_real_combo_tilt",
+    "S3e_real_hip_splay",
+    "S4a_slippery_floor",
+    "S4b_sticky_floor",
+    "S5_sensor_imu_yaw",
+    "S5b_real_jvel_8p4v_yaw25",
+    "S6_coldstart_push"
+  ],
+  "steps": 1050,
+  "max_mae_rad": 0.11,
+  "max_worst_joint_mae_deg": 22.0
+}

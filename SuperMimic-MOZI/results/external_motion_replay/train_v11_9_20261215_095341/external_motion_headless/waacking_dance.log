@@ -1,0 +1,8 @@
+========================================================================
+[Sim2Sim] ONNX   : /root/mozi_rl/rl/runs/train_v11_9/20261215_095341/policy.onnx
+[Sim2Sim] Model  : /root/mozi_rl/model/mjcf/robot_moziv1.1.xml
+[Sim2Sim] Action : 19-DoF (head=ON), Clip=3.0, Frames=689 (13.78s @ 50Hz), CyclicTrain=true
+[Sim2Sim] BAM    : HD1910M M6, Kp(legs=16.0, others=10.0), Vin=7.7V, Delay=24.0ms (6 substeps), Gyro=trunk
+[Sim2Sim] Play   : loop_mode=seamless, clip_yaw_delta=-6.1 deg, auto_reset_on_fall=True, speed=1.0x
+========================================================================
+[Headless Summary] steps=689 | loops=1 | first_fall=None | falls=0 | joint_MAE=0.0437 rad | head_MAE=0.0826 rad | mean_z=0.199 m

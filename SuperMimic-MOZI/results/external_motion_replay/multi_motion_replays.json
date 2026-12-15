@@ -1,0 +1,269 @@
+{
+  "chosen": "train_queue1",
+  "policies": [
+    {
+      "tag": "train_train_v11_9_9000",
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_132934",
+      "iterations": 9000,
+      "clips": [
+        {
+          "clip": "tiktok",
+          "holdout": true,
+          "steps": 1654,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.173,
+          "head_mae_rad": 0.1621,
+          "mean_z_m": 0.196
+        },
+        {
+          "clip": "tieshankao",
+          "holdout": true,
+          "steps": 811,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.1788,
+          "head_mae_rad": 0.165,
+          "mean_z_m": 0.187
+        },
+        {
+          "clip": "freestyle_dance",
+          "holdout": false,
+          "steps": 971,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0606,
+          "head_mae_rad": 0.0925,
+          "mean_z_m": 0.198
+        },
+        {
+          "clip": "gouxiong_duosuomao",
+          "holdout": false,
+          "steps": 501,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0731,
+          "head_mae_rad": 0.1174,
+          "mean_z_m": 0.199
+        },
+        {
+          "clip": "hiphop_dance",
+          "holdout": false,
+          "steps": 965,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.064,
+          "head_mae_rad": 0.0832,
+          "mean_z_m": 0.197
+        },
+        {
+          "clip": "jazz_dance",
+          "holdout": false,
+          "steps": 756,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.2309,
+          "head_mae_rad": 0.1529,
+          "mean_z_m": 0.199
+        },
+        {
+          "clip": "langzi_tiqiu",
+          "holdout": false,
+          "steps": 461,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0803,
+          "head_mae_rad": 0.1003,
+          "mean_z_m": 0.2
+        },
+        {
+          "clip": "popping_dance",
+          "holdout": false,
+          "steps": 879,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0595,
+          "head_mae_rad": 0.1159,
+          "mean_z_m": 0.199
+        },
+        {
+          "clip": "shanshenbu",
+          "holdout": false,
+          "steps": 633,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0465,
+          "head_mae_rad": 0.0849,
+          "mean_z_m": 0.206
+        },
+        {
+          "clip": "waacking_dance",
+          "holdout": false,
+          "steps": 689,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0526,
+          "head_mae_rad": 0.0742,
+          "mean_z_m": 0.2
+        },
+        {
+          "clip": "yaotouhuangnao",
+          "holdout": false,
+          "steps": 399,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0536,
+          "head_mae_rad": 0.076,
+          "mean_z_m": 0.195
+        }
+      ],
+      "falls_total": 0,
+      "clips_completed_no_fall": 11,
+      "mean_joint_mae_rad_seen": 0.08012222222222222,
+      "mean_joint_mae_rad_unseen": 0.1759
+    },
+    {
+      "tag": "train_queue1",
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_095341",
+      "iterations": 10000,
+      "clips": [
+        {
+          "clip": "tiktok",
+          "holdout": true,
+          "steps": 1654,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.1547,
+          "head_mae_rad": 0.1222,
+          "mean_z_m": 0.196
+        },
+        {
+          "clip": "tieshankao",
+          "holdout": true,
+          "steps": 811,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.1599,
+          "head_mae_rad": 0.3022,
+          "mean_z_m": 0.189
+        },
+        {
+          "clip": "freestyle_dance",
+          "holdout": false,
+          "steps": 971,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0475,
+          "head_mae_rad": 0.0801,
+          "mean_z_m": 0.198
+        },
+        {
+          "clip": "gouxiong_duosuomao",
+          "holdout": false,
+          "steps": 501,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0581,
+          "head_mae_rad": 0.0817,
+          "mean_z_m": 0.201
+        },
+        {
+          "clip": "hiphop_dance",
+          "holdout": false,
+          "steps": 965,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.054,
+          "head_mae_rad": 0.0838,
+          "mean_z_m": 0.197
+        },
+        {
+          "clip": "jazz_dance",
+          "holdout": false,
+          "steps": 756,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0458,
+          "head_mae_rad": 0.0808,
+          "mean_z_m": 0.2
+        },
+        {
+          "clip": "langzi_tiqiu",
+          "holdout": false,
+          "steps": 461,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0641,
+          "head_mae_rad": 0.1153,
+          "mean_z_m": 0.202
+        },
+        {
+          "clip": "popping_dance",
+          "holdout": false,
+          "steps": 879,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0487,
+          "head_mae_rad": 0.0608,
+          "mean_z_m": 0.199
+        },
+        {
+          "clip": "shanshenbu",
+          "holdout": false,
+          "steps": 633,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0385,
+          "head_mae_rad": 0.0572,
+          "mean_z_m": 0.206
+        },
+        {
+          "clip": "waacking_dance",
+          "holdout": false,
+          "steps": 689,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.0437,
+          "head_mae_rad": 0.0826,
+          "mean_z_m": 0.199
+        },
+        {
+          "clip": "yaotouhuangnao",
+          "holdout": false,
+          "steps": 399,
+          "loops": 1,
+          "first_fall": null,
+          "falls": 0,
+          "joint_mae_rad": 0.043,
+          "head_mae_rad": 0.0788,
+          "mean_z_m": 0.196
+        }
+      ],
+      "falls_total": 0,
+      "clips_completed_no_fall": 11,
+      "mean_joint_mae_rad_seen": 0.04926666666666667,
+      "mean_joint_mae_rad_unseen": 0.1573
+    }
+  ]
+}

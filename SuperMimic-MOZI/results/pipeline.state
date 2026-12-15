@@ -1,0 +1,58 @@
+2026-12-15 09:31:58 | setup | OK | tools/set_up.sh with pinned BAM 62bd8ce1 and --skip-retarget; see wsl_setup.log
+2026-12-15 09:32:07 | doctor | OK | 
+2026-12-15 09:32:15 | dryrun | OK | 
+2026-12-15 09:37:30 | smoke | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_093216 spi=0.0918 peak_vram_mib=10155
+2026-12-15 09:53:24 | train_single | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_093730 iters=10000
+2026-12-15 09:53:40 | stress_single | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 10:12:16 | train_queue1 | OK | run=/root/mozi_rl/rl/runs/train_v11_9/20261215_095341 iters=10000
+2026-12-15 10:12:33 | stress_queue1 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 10:25:22 | train_queue2 | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_101233 iters=8000
+2026-12-15 10:25:39 | stress_queue2 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 10:33:48 | train_queue3 | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_102539 iters=5000
+2026-12-15 10:34:05 | stress_queue3 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 10:53:17 | train_queue4 | OK | run=/root/mozi_rl/rl/runs/jazz_dance/20261215_103405 iters=10000
+2026-12-15 10:53:35 | stress_queue4 | FAIL | rc=1 Summary: 11/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 11:37:33 | train_freestyle_dance_10000 | OK | run=/root/mozi_rl/rl/runs/freestyle_dance/20261215_112141 iters=10000
+2026-12-15 11:37:50 | stress_freestyle_dance_10000 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 11:56:06 | train_waacking_dance_10000 | OK | run=/root/mozi_rl/rl/runs/waacking_dance/20261215_113750 iters=10000
+2026-12-15 11:56:23 | stress_waacking_dance_10000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 12:14:27 | train_popping_dance_10000 | OK | run=/root/mozi_rl/rl/runs/popping_dance/20261215_115623 iters=10000
+2026-12-15 12:14:44 | stress_popping_dance_10000 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 12:33:05 | train_gouxiong_duosuomao_10000 | OK | run=/root/mozi_rl/rl/runs/gouxiong_duosuomao/20261215_121444 iters=10000
+2026-12-15 12:33:22 | stress_gouxiong_duosuomao_10000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 12:51:54 | train_langzi_tiqiu_10000 | OK | run=/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_123322 iters=10000
+2026-12-15 12:52:11 | stress_langzi_tiqiu_10000 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 13:10:40 | train_shanshenbu_10000 | OK | run=/root/mozi_rl/rl/runs/shanshenbu/20261215_125211 iters=10000
+2026-12-15 13:10:57 | stress_shanshenbu_10000 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 13:29:17 | train_yaotouhuangnao_10000 | OK | run=/root/mozi_rl/rl/runs/yaotouhuangnao/20261215_131058 iters=10000
+2026-12-15 13:29:34 | stress_yaotouhuangnao_10000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 13:43:52 | train_train_v11_9_9000 | OK | run=/root/mozi_rl/rl/runs/train_v11_9/20261215_132934 iters=9000
+2026-12-15 13:44:08 | stress_train_v11_9_9000 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 13:56:46 | train_jazz_dance_8000 | OK | run=/root/mozi_rl/rl/runs/jazz_dance/20261215_134408 iters=8000
+2026-12-15 13:57:02 | stress_jazz_dance_8000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 14:11:28 | train_freestyle_dance_9000 | OK | run=/root/mozi_rl/rl/runs/freestyle_dance/20261215_135703 iters=9000
+2026-12-15 14:11:44 | stress_freestyle_dance_9000 | FAIL | rc=1 Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 14:19:53 | train_popping_dance_5000 | OK | run=/root/mozi_rl/rl/runs/popping_dance/20261215_141145 iters=5000
+2026-12-15 14:20:10 | stress_popping_dance_5000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 14:39:48 | train_shanshenbu_9000 | OK | run=/root/mozi_rl/rl/runs/shanshenbu/20261215_142010 iters=9000
+2026-12-15 14:40:05 | stress_shanshenbu_9000 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 15:01:56 | train_langzi_tiqiu_9000_seed1 | OK | run=/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_144106 iters=9000
+2026-12-15 15:02:16 | stress_langzi_tiqiu_9000_seed1 | FAIL | rc=1 Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 15:20:52 | train_langzi_tiqiu_8000_seed1 | OK | run=/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_150229 iters=8000
+2026-12-15 15:21:11 | stress_langzi_tiqiu_8000_seed1 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 15:44:28 | train_freestyle_dance_10000_seed1 | OK | run=/root/mozi_rl/rl/runs/freestyle_dance/20261215_152124 iters=10000
+2026-12-15 15:44:47 | stress_freestyle_dance_10000_seed1 | FAIL | rc=1 Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 16:08:04 | train_freestyle_dance_10000_seed2 | OK | run=/root/mozi_rl/rl/runs/freestyle_dance/20261215_154501 iters=10000
+2026-12-15 16:08:23 | stress_freestyle_dance_10000_seed2 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 16:26:49 | train_jazz_dance_8000_seed1 | OK | run=/root/mozi_rl/rl/runs/jazz_dance/20261215_160837 iters=8000
+2026-12-15 16:27:09 | stress_jazz_dance_8000_seed1 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 16:46:05 | train_hiphop_dance_8000_seed1 | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_162724 iters=8000
+2026-12-15 16:46:24 | stress_hiphop_dance_8000_seed1 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 17:05:23 | train_hiphop_dance_8000_seed2 | OK | run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_164639 iters=8000
+2026-12-15 17:05:42 | stress_hiphop_dance_8000_seed2 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 17:26:44 | train_train_v11_9_9000_seed1 | OK | run=/root/mozi_rl/rl/runs/train_v11_9/20261215_170557 iters=9000
+2026-12-15 17:27:03 | stress_train_v11_9_9000_seed1 | FAIL | rc=1 Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 18:12:33 | train_train_v11_9_20000 | OK | run=/root/mozi_rl/rl/runs/train_v11_9/20261215_172720 iters=20000
+2026-12-15 18:12:52 | stress_train_v11_9_20000 | FAIL | rc=1 Summary: 11/13 scenarios passed (0 falls & no tracking collapse).
+2026-12-15 18:36:03 | train_langzi_tiqiu_10000_seed2 | OK | run=/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_181310 iters=10000
+2026-12-15 18:36:22 | stress_langzi_tiqiu_10000_seed2 | OK | Summary: 13/13 scenarios passed (0 falls & no tracking collapse).

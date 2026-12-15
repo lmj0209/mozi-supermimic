@@ -1,0 +1,340 @@
+[
+  {
+    "scenario": "S1_nominal_p12_24ms",
+    "desc": "Real P12/P5 nominal (24ms, u=0.8, 7.7V)",
+    "delay_ms": 24.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04228791220836046,
+    "worst_joint": "right_knee",
+    "worst_joint_mae_deg": 3.681515666650907,
+    "cmd_hf4_ratio": 0.00429,
+    "cmd_ddq_p95_rad": 0.01361,
+    "foot_max_h_cm": [
+      4.57,
+      2.0
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20061006749782823
+  },
+  {
+    "scenario": "S1b_fast_p12_16ms",
+    "desc": "Fast lower-bound delay (16ms, u=0.8, 7.7V)",
+    "delay_ms": 16.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.043164627054331675,
+    "worst_joint": "right_knee",
+    "worst_joint_mae_deg": 3.871574839398346,
+    "cmd_hf4_ratio": 0.0042,
+    "cmd_ddq_p95_rad": 0.01361,
+    "foot_max_h_cm": [
+      4.48,
+      2.25
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20052777834688565
+  },
+  {
+    "scenario": "S2_unoq_40ms_drop12",
+    "desc": "UNO Q tail (40ms + 12% bursty drop + 5% skip)",
+    "delay_ms": 40.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04408577426045796,
+    "worst_joint": "right_hip_pitch",
+    "worst_joint_mae_deg": 3.816555492083902,
+    "cmd_hf4_ratio": 0.00949,
+    "cmd_ddq_p95_rad": 0.01965,
+    "foot_max_h_cm": [
+      4.84,
+      2.15
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20040558817811535
+  },
+  {
+    "scenario": "S3_hw_mismatch_slop_lowv",
+    "desc": "HW mismatch (-4deg knee/ankle slop, -3deg ankle_roll, asym Kp, +8% mass, 7.2V, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.049154665641846264,
+    "worst_joint": "left_hip_yaw",
+    "worst_joint_mae_deg": 5.6806688039991435,
+    "cmd_hf4_ratio": 0.00437,
+    "cmd_ddq_p95_rad": 0.01437,
+    "foot_max_h_cm": [
+      4.94,
+      2.47
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.19931473589547402
+  },
+  {
+    "scenario": "S3b_real_soft_legs_com",
+    "desc": "Real capture stress (Kp_legs=9.0, hip_roll +4.6/-4.0deg, CoM -1.8cm, fric 1.35x, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04864985455774264,
+    "worst_joint": "left_hip_yaw",
+    "worst_joint_mae_deg": 5.01844388540221,
+    "cmd_hf4_ratio": 0.00473,
+    "cmd_ddq_p95_rad": 0.01464,
+    "foot_max_h_cm": [
+      4.4,
+      1.02
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.1994701445234479
+  },
+  {
+    "scenario": "S3c_hardfloor_inertia_tilt",
+    "desc": "Hard tile (solref=5ms/0.4, tors=0.02), 1.8x inertia, +2.5deg IMU pitch, 0.04 gyro bias (28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04615065854538599,
+    "worst_joint": "right_hip_roll",
+    "worst_joint_mae_deg": 4.79952423356646,
+    "cmd_hf4_ratio": 0.00835,
+    "cmd_ddq_p95_rad": 0.05779,
+    "foot_max_h_cm": [
+      4.99,
+      2.04
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20216428947324994
+  },
+  {
+    "scenario": "S3d_real_combo_tilt",
+    "desc": "Real-fall combo (1.15x mass, 1.8x iner, CoM +15/+20mm, Kp_legs=8.0, hard floor, +2deg IMU, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04820157384212478,
+    "worst_joint": "head",
+    "worst_joint_mae_deg": 4.870652041840165,
+    "cmd_hf4_ratio": 0.00798,
+    "cmd_ddq_p95_rad": 0.05984,
+    "foot_max_h_cm": [
+      4.7,
+      2.25
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20093941523897954
+  },
+  {
+    "scenario": "S3e_real_hip_splay",
+    "desc": "Real board hip-roll splay (-6.5/+6.1deg, +2.2deg ankle, Kp_legs=9.0 asym, 1.08x mass, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04799260932847823,
+    "worst_joint": "head",
+    "worst_joint_mae_deg": 4.718726924776275,
+    "cmd_hf4_ratio": 0.00488,
+    "cmd_ddq_p95_rad": 0.01995,
+    "foot_max_h_cm": [
+      4.54,
+      2.14
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20065516455278326
+  },
+  {
+    "scenario": "S4a_slippery_floor",
+    "desc": "Slippery floor (u=0.45, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04289169826538024,
+    "worst_joint": "right_knee",
+    "worst_joint_mae_deg": 3.731702100118555,
+    "cmd_hf4_ratio": 0.00442,
+    "cmd_ddq_p95_rad": 0.01443,
+    "foot_max_h_cm": [
+      4.63,
+      1.93
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.2006706198276725
+  },
+  {
+    "scenario": "S4b_sticky_floor",
+    "desc": "Sticky rubber floor (u=1.40, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.042679072420855994,
+    "worst_joint": "right_hip_pitch",
+    "worst_joint_mae_deg": 3.7006656959577238,
+    "cmd_hf4_ratio": 0.00438,
+    "cmd_ddq_p95_rad": 0.01272,
+    "foot_max_h_cm": [
+      4.71,
+      2.25
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.2005086590661761
+  },
+  {
+    "scenario": "S5_sensor_imu_yaw",
+    "desc": "IMU 20ms lag + 1.15x gyro + +12deg yaw drift + noise (28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04235843183893656,
+    "worst_joint": "left_knee",
+    "worst_joint_mae_deg": 3.6655573215219786,
+    "cmd_hf4_ratio": 0.00825,
+    "cmd_ddq_p95_rad": 0.05812,
+    "foot_max_h_cm": [
+      4.95,
+      2.55
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20061399304251062
+  },
+  {
+    "scenario": "S5b_real_jvel_8p4v_yaw25",
+    "desc": "Real HD1910M (20ms jvel lag, 0.90x jvel, 8.4V LiPo, +1.2cm CoM, +25deg yaw, 28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.04417043000340243,
+    "worst_joint": "head",
+    "worst_joint_mae_deg": 3.827114632219853,
+    "cmd_hf4_ratio": 0.00842,
+    "cmd_ddq_p95_rad": 0.05858,
+    "foot_max_h_cm": [
+      5.14,
+      2.53
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20092583884207899
+  },
+  {
+    "scenario": "S6_coldstart_push",
+    "desc": "SETTLE(1s, last_act=0) -> RUNNING + 2x 0.12 m/s pushes (28ms)",
+    "delay_ms": 28.0,
+    "steps": 1050,
+    "loops": 2,
+    "first_fall": null,
+    "falls": 0,
+    "passed": true,
+    "tracking_collapsed": false,
+    "collapse_reason": null,
+    "joint_mae_rad": 0.042110845092286735,
+    "worst_joint": "left_hip_yaw",
+    "worst_joint_mae_deg": 3.6158955755330515,
+    "cmd_hf4_ratio": 0.00441,
+    "cmd_ddq_p95_rad": 0.01391,
+    "foot_max_h_cm": [
+      4.74,
+      2.18
+    ],
+    "ref_foot_max_h_cm": [
+      6.33,
+      1.93
+    ],
+    "mean_z_m": 0.20067903213075874
+  }
+]

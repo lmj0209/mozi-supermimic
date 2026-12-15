@@ -1,0 +1,4147 @@
+{
+  "runs": [
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/hiphop_dance/20261215_093730",
+      "status": "trained_candidate",
+      "motion_name": "hiphop_dance",
+      "motion_clips": [
+        "hiphop_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "9e4b705279bbec0d18788a52f7c6df3661840ca8cb02ea2d3cd71e37e21525ca",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04269868769120337,
+        "nominal_worst_joint": "left_ankle_pitch",
+        "nominal_worst_joint_mae_deg": 4.714898176488735,
+        "nominal_foot_lift_cm": [
+          1.16,
+          1.23
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 5,
+          "passed_13": 5
+        },
+        "6000": {
+          "seeds": 5,
+          "passed_13": 5
+        },
+        "7000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 5,
+          "passed_13": 5
+        },
+        "9000": {
+          "seeds": 5,
+          "passed_13": 0
+        },
+        "10000": {
+          "seeds": 10,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_single",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_095341",
+      "status": "trained_candidate",
+      "motion_name": "train_v11_9",
+      "motion_clips": [
+        "freestyle_dance",
+        "gouxiong_duosuomao",
+        "hiphop_dance",
+        "jazz_dance",
+        "langzi_tiqiu",
+        "popping_dance",
+        "shanshenbu",
+        "waacking_dance",
+        "yaotouhuangnao"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "a074d50ca9d6dbeb38092feeab1958893c0b445df1906294e04c2e8a311f509e",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04607641373169017,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 4.431600387029906,
+        "nominal_foot_lift_cm": [
+          3.59,
+          1.17
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_queue1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/hiphop_dance/20261215_101233",
+      "status": "trained_candidate",
+      "motion_name": "hiphop_dance",
+      "motion_clips": [
+        "hiphop_dance"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "5e5ec1e58bf5cac7b5d928f51a5a03ec9f65af021003ac7d8eb1433ea60a7cf6",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04512650876187329,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 4.785099978529898,
+        "nominal_foot_lift_cm": [
+          1.14,
+          1.03
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "8000": {
+          "seeds": 2,
+          "passed_13": 2
+        }
+      },
+      "heldout_full_pass": "5/5",
+      "stage": "train_queue2",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/hiphop_dance/20261215_102539",
+      "status": "trained_candidate",
+      "motion_name": "hiphop_dance",
+      "motion_clips": [
+        "hiphop_dance"
+      ],
+      "iterations": 5000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "839adb367f77eeef952a55f49af896d625dfd35c762299f3e8b82f8582bfca85",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04998166629894813,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 4.998283114694729,
+        "nominal_foot_lift_cm": [
+          1.06,
+          0.97
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "5000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_queue3",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/jazz_dance/20261215_103405",
+      "status": "trained_candidate",
+      "motion_name": "jazz_dance",
+      "motion_clips": [
+        "jazz_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "de0f4cf759e0520f92ba055dc4f6489246fd4ad0f90e4ce8bd2bf69e44dd44de",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 11,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt",
+          "S3e_real_hip_splay"
+        ],
+        "nominal_joint_mae_rad": 0.030715812365330317,
+        "nominal_worst_joint": "right_hip_pitch",
+        "nominal_worst_joint_mae_deg": 2.9607955201553655,
+        "nominal_foot_lift_cm": [
+          0.67,
+          0.73
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_queue4",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/freestyle_dance/20261215_112141",
+      "status": "trained_candidate",
+      "motion_name": "freestyle_dance",
+      "motion_clips": [
+        "freestyle_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "73645f52182355a4efb4e8cf0f5bdd3954b118f9feb5f95c5b024c24795360c9",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04566174917995367,
+        "nominal_worst_joint": "right_hip_pitch",
+        "nominal_worst_joint_mae_deg": 4.355281369289323,
+        "nominal_foot_lift_cm": [
+          3.46,
+          2.76
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_freestyle_dance_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/waacking_dance/20261215_113750",
+      "status": "trained_candidate",
+      "motion_name": "waacking_dance",
+      "motion_clips": [
+        "waacking_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "8aab44febc262f5035ae437a2aa74c247eebee97c570dba9e3699570115a4aeb",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.03564909663732393,
+        "nominal_worst_joint": "left_ankle_pitch",
+        "nominal_worst_joint_mae_deg": 3.375253120799512,
+        "nominal_foot_lift_cm": [
+          0.14,
+          0.99
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 2
+        }
+      },
+      "heldout_full_pass": "5/5",
+      "stage": "train_waacking_dance_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/popping_dance/20261215_115623",
+      "status": "trained_candidate",
+      "motion_name": "popping_dance",
+      "motion_clips": [
+        "popping_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "50f2b94e32cfc6d796b59b87cbd8c8b8c59d0cd795d6523a64f27e89de35f3d3",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04044956722352896,
+        "nominal_worst_joint": "left_ankle_pitch",
+        "nominal_worst_joint_mae_deg": 7.092785190799201,
+        "nominal_foot_lift_cm": [
+          0.6,
+          1.01
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_popping_dance_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/gouxiong_duosuomao/20261215_121444",
+      "status": "trained_candidate",
+      "motion_name": "gouxiong_duosuomao",
+      "motion_clips": [
+        "gouxiong_duosuomao"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "9927dcff18576514092b6cbdbcdb1d0451959c792245b2903e330781ce8e1830",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.047624208214233056,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 6.42397362980012,
+        "nominal_foot_lift_cm": [
+          3.37,
+          3.87
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 2
+        }
+      },
+      "heldout_full_pass": "5/5",
+      "stage": "train_gouxiong_duosuomao_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_123322",
+      "status": "trained_candidate",
+      "motion_name": "langzi_tiqiu",
+      "motion_clips": [
+        "langzi_tiqiu"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "c3bd38338aa066827a603def65a7d7702030de6cd62bf46ed47d8a95ab1c9ac5",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04943497435672357,
+        "nominal_worst_joint": "right_knee",
+        "nominal_worst_joint_mae_deg": 4.558122928276474,
+        "nominal_foot_lift_cm": [
+          4.84,
+          2.17
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_langzi_tiqiu_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/shanshenbu/20261215_125211",
+      "status": "trained_candidate",
+      "motion_name": "shanshenbu",
+      "motion_clips": [
+        "shanshenbu"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "63f6f902b42fbcd6b8b0fae88d0e87061252c75431b2ee4acc3d56bdbddd1cfa",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.039197461196705516,
+        "nominal_worst_joint": "left_hip_pitch",
+        "nominal_worst_joint_mae_deg": 5.6257773223428975,
+        "nominal_foot_lift_cm": [
+          1.45,
+          2.23
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 0
+        }
+      },
+      "stage": "train_shanshenbu_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/yaotouhuangnao/20261215_131058",
+      "status": "trained_candidate",
+      "motion_name": "yaotouhuangnao",
+      "motion_clips": [
+        "yaotouhuangnao"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "999b27d2edb2ffe9def3a70420fabe207718556062075c402222e02ca7ac9b3c",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04466157249267981,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 4.8759730809012325,
+        "nominal_foot_lift_cm": [
+          1.22,
+          2.51
+        ]
+      },
+      "snapshot_sweep": {
+        "1000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "2000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "3000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "4000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "5000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "6000": {
+          "seeds": 1,
+          "passed_13": 0
+        },
+        "7000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "8000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "9000": {
+          "seeds": 1,
+          "passed_13": 1
+        },
+        "10000": {
+          "seeds": 2,
+          "passed_13": 2
+        }
+      },
+      "heldout_full_pass": "5/5",
+      "stage": "train_yaotouhuangnao_10000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_132934",
+      "status": "trained_candidate",
+      "motion_name": "train_v11_9",
+      "motion_clips": [
+        "freestyle_dance",
+        "gouxiong_duosuomao",
+        "hiphop_dance",
+        "jazz_dance",
+        "langzi_tiqiu",
+        "popping_dance",
+        "shanshenbu",
+        "waacking_dance",
+        "yaotouhuangnao"
+      ],
+      "iterations": 9000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "7c5bd08f0e033b8d5ccd2f236209535c24652bb7d913b1c6d7b8ce75133f4104",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.059378636877295235,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 5.342953481699172,
+        "nominal_foot_lift_cm": [
+          2.96,
+          1.27
+        ]
+      },
+      "stage": "train_train_v11_9_9000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/jazz_dance/20261215_134408",
+      "status": "trained_candidate",
+      "motion_name": "jazz_dance",
+      "motion_clips": [
+        "jazz_dance"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "4baf4e4908b64821b5760dfd5c86c73977006c2d6a85316a27c8f99fc9e761cd",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.03303137198434327,
+        "nominal_worst_joint": "right_hip_yaw",
+        "nominal_worst_joint_mae_deg": 4.071441308751034,
+        "nominal_foot_lift_cm": [
+          1.43,
+          0.67
+        ]
+      },
+      "heldout_full_pass": "2/5",
+      "stage": "train_jazz_dance_8000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/freestyle_dance/20261215_135703",
+      "status": "trained_candidate",
+      "motion_name": "freestyle_dance",
+      "motion_clips": [
+        "freestyle_dance"
+      ],
+      "iterations": 9000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "5b9dafee57a5386e86cc2eb7bf0d70eae049b7008628228b7dfe8cb671c30fd6",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 0,
+        "total": 13,
+        "failing": [
+          "S1_nominal_p12_24ms",
+          "S1b_fast_p12_16ms",
+          "S2_unoq_40ms_drop12",
+          "S3_hw_mismatch_slop_lowv",
+          "S3b_real_soft_legs_com",
+          "S3c_hardfloor_inertia_tilt",
+          "S3d_real_combo_tilt",
+          "S3e_real_hip_splay",
+          "S4a_slippery_floor",
+          "S4b_sticky_floor",
+          "S5_sensor_imu_yaw",
+          "S5b_real_jvel_8p4v_yaw25",
+          "S6_coldstart_push"
+        ],
+        "nominal_joint_mae_rad": 0.17787076216963624,
+        "nominal_worst_joint": "left_shoulder_pitch",
+        "nominal_worst_joint_mae_deg": 50.60689539226329,
+        "nominal_foot_lift_cm": [
+          3.68,
+          1.46
+        ]
+      },
+      "stage": "train_freestyle_dance_9000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/popping_dance/20261215_141145",
+      "status": "trained_candidate",
+      "motion_name": "popping_dance",
+      "motion_clips": [
+        "popping_dance"
+      ],
+      "iterations": 5000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "77c751aadd1aff356326666bd96b35b32cb8b52ae05f9d7a04116e7ab490c6cb",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.06207931472159341,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 7.657528197243039,
+        "nominal_foot_lift_cm": [
+          0.44,
+          0.75
+        ]
+      },
+      "heldout_full_pass": "5/5",
+      "stage": "train_popping_dance_5000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/shanshenbu/20261215_142010",
+      "status": "trained_candidate",
+      "motion_name": "shanshenbu",
+      "motion_clips": [
+        "shanshenbu"
+      ],
+      "iterations": 9000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "44fab7aec47f1eca1470d6674819c1108064369da62e2696d47e2222d3b19b37",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04010880948837354,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 7.443336973522509,
+        "nominal_foot_lift_cm": [
+          1.86,
+          1.89
+        ]
+      },
+      "stage": "train_shanshenbu_9000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_144106",
+      "status": "trained_candidate",
+      "motion_name": "langzi_tiqiu",
+      "motion_clips": [
+        "langzi_tiqiu"
+      ],
+      "iterations": 9000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "f49def520fb6dfbf5376545d2edee1decb51f20b9bc4f49cc010b3a7ef1be27d",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 0,
+        "total": 13,
+        "failing": [
+          "S1_nominal_p12_24ms",
+          "S1b_fast_p12_16ms",
+          "S2_unoq_40ms_drop12",
+          "S3_hw_mismatch_slop_lowv",
+          "S3b_real_soft_legs_com",
+          "S3c_hardfloor_inertia_tilt",
+          "S3d_real_combo_tilt",
+          "S3e_real_hip_splay",
+          "S4a_slippery_floor",
+          "S4b_sticky_floor",
+          "S5_sensor_imu_yaw",
+          "S5b_real_jvel_8p4v_yaw25",
+          "S6_coldstart_push"
+        ],
+        "nominal_joint_mae_rad": 0.14463628643664242,
+        "nominal_worst_joint": "left_elbow",
+        "nominal_worst_joint_mae_deg": 25.38754291750177,
+        "nominal_foot_lift_cm": [
+          4.59,
+          0.56
+        ]
+      },
+      "stage": "train_langzi_tiqiu_9000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_150229",
+      "status": "trained_candidate",
+      "motion_name": "langzi_tiqiu",
+      "motion_clips": [
+        "langzi_tiqiu"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "3337d570ac2c29dcb0cdc2b9351caf39c976ddb8c276d0b086f192065cdf17a6",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.04998166686742421,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 6.172838306379012,
+        "nominal_foot_lift_cm": [
+          4.5,
+          2.9
+        ]
+      },
+      "stage": "train_langzi_tiqiu_8000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/freestyle_dance/20261215_152124",
+      "status": "trained_candidate",
+      "motion_name": "freestyle_dance",
+      "motion_clips": [
+        "freestyle_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "556251e4352da9e8e01ca351c1e7e123d26842c29808b75d3e6f6570607c5cbc",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 0,
+        "total": 13,
+        "failing": [
+          "S1_nominal_p12_24ms",
+          "S1b_fast_p12_16ms",
+          "S2_unoq_40ms_drop12",
+          "S3_hw_mismatch_slop_lowv",
+          "S3b_real_soft_legs_com",
+          "S3c_hardfloor_inertia_tilt",
+          "S3d_real_combo_tilt",
+          "S3e_real_hip_splay",
+          "S4a_slippery_floor",
+          "S4b_sticky_floor",
+          "S5_sensor_imu_yaw",
+          "S5b_real_jvel_8p4v_yaw25",
+          "S6_coldstart_push"
+        ],
+        "nominal_joint_mae_rad": 0.21431860135327346,
+        "nominal_worst_joint": "left_shoulder_pitch",
+        "nominal_worst_joint_mae_deg": 69.75842692134066,
+        "nominal_foot_lift_cm": [
+          3.15,
+          2.99
+        ]
+      },
+      "stage": "train_freestyle_dance_10000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/freestyle_dance/20261215_154501",
+      "status": "trained_candidate",
+      "motion_name": "freestyle_dance",
+      "motion_clips": [
+        "freestyle_dance"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 2,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "e8479dd23f225d1e3a9265295425e33e8d79562b7bea61da85f92b686a687af2",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04529640350148185,
+        "nominal_worst_joint": "left_hip_pitch",
+        "nominal_worst_joint_mae_deg": 4.823332763552124,
+        "nominal_foot_lift_cm": [
+          3.12,
+          1.82
+        ]
+      },
+      "stage": "train_freestyle_dance_10000_seed2",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/jazz_dance/20261215_160837",
+      "status": "trained_candidate",
+      "motion_name": "jazz_dance",
+      "motion_clips": [
+        "jazz_dance"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "1a6e719251389ec47ec13fb640282583d9fc0d2fb2b1929a035116034bd9a0de",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.03537914548655064,
+        "nominal_worst_joint": "left_hip_pitch",
+        "nominal_worst_joint_mae_deg": 3.1311020424561407,
+        "nominal_foot_lift_cm": [
+          1.1,
+          0.86
+        ]
+      },
+      "stage": "train_jazz_dance_8000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/hiphop_dance/20261215_162724",
+      "status": "trained_candidate",
+      "motion_name": "hiphop_dance",
+      "motion_clips": [
+        "hiphop_dance"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "eb78cd89407ba74153f47b5d19c318722f84694ac67c9c1e8325a04d3caec1ee",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04479709036579359,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 4.152948376227453,
+        "nominal_foot_lift_cm": [
+          1.08,
+          1.14
+        ]
+      },
+      "stage": "train_hiphop_dance_8000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/hiphop_dance/20261215_164639",
+      "status": "trained_candidate",
+      "motion_name": "hiphop_dance",
+      "motion_clips": [
+        "hiphop_dance"
+      ],
+      "iterations": 8000,
+      "num_envs": 2048,
+      "seed": 2,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "af04f359177f7918924358c3e974a78ecfba50722adf7ce2d97a65ecf781ab34",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04557511847522686,
+        "nominal_worst_joint": "left_knee",
+        "nominal_worst_joint_mae_deg": 4.750512654483131,
+        "nominal_foot_lift_cm": [
+          0.98,
+          1.13
+        ]
+      },
+      "stage": "train_hiphop_dance_8000_seed2",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_170557",
+      "status": "trained_candidate",
+      "motion_name": "train_v11_9",
+      "motion_clips": [
+        "freestyle_dance",
+        "gouxiong_duosuomao",
+        "hiphop_dance",
+        "jazz_dance",
+        "langzi_tiqiu",
+        "popping_dance",
+        "shanshenbu",
+        "waacking_dance",
+        "yaotouhuangnao"
+      ],
+      "iterations": 9000,
+      "num_envs": 2048,
+      "seed": 1,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "91dd17b83dbc919bae25a3768b7fc5840450f545fbd5b99c06ee12e42da247ad",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 12,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt"
+        ],
+        "nominal_joint_mae_rad": 0.06706009858100435,
+        "nominal_worst_joint": "head",
+        "nominal_worst_joint_mae_deg": 6.761141278883573,
+        "nominal_foot_lift_cm": [
+          3.55,
+          1.78
+        ]
+      },
+      "stage": "train_train_v11_9_9000_seed1",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/train_v11_9/20261215_172720",
+      "status": "trained_candidate",
+      "motion_name": "train_v11_9",
+      "motion_clips": [
+        "freestyle_dance",
+        "gouxiong_duosuomao",
+        "hiphop_dance",
+        "jazz_dance",
+        "langzi_tiqiu",
+        "popping_dance",
+        "shanshenbu",
+        "waacking_dance",
+        "yaotouhuangnao"
+      ],
+      "iterations": 20000,
+      "num_envs": 2048,
+      "seed": 42,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "fcbc424056ff811068684b1c37014d6ab61c08f53e4bc44526cacdc027c1e6d8",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 11,
+        "total": 13,
+        "failing": [
+          "S3d_real_combo_tilt",
+          "S3e_real_hip_splay"
+        ],
+        "nominal_joint_mae_rad": 0.041251900900666834,
+        "nominal_worst_joint": "left_ankle_pitch",
+        "nominal_worst_joint_mae_deg": 3.6731003021092214,
+        "nominal_foot_lift_cm": [
+          2.59,
+          1.92
+        ]
+      },
+      "stage": "train_train_v11_9_20000",
+      "train_result": "OK"
+    },
+    {
+      "run_dir": "/root/mozi_rl/rl/runs/langzi_tiqiu/20261215_181310",
+      "status": "trained_candidate",
+      "motion_name": "langzi_tiqiu",
+      "motion_clips": [
+        "langzi_tiqiu"
+      ],
+      "iterations": 10000,
+      "num_envs": 2048,
+      "seed": 2,
+      "cyclic": true,
+      "delay_ms": [
+        4,
+        12
+      ],
+      "onnx_sha256": "8988f609f92729841738ab6622e10ed60cc198bcaabc1ac7ff8dd168ec039771",
+      "versions": {
+        "torch": "2.9.1+cu128",
+        "mjlab": "1.3.0",
+        "mujoco-warp": "3.8.1",
+        "warp-lang": "1.12.0",
+        "better-actuator-models": "1.0.1"
+      },
+      "stress": {
+        "passed": 13,
+        "total": 13,
+        "failing": [],
+        "nominal_joint_mae_rad": 0.04228791220836046,
+        "nominal_worst_joint": "right_knee",
+        "nominal_worst_joint_mae_deg": 3.681515666650907,
+        "nominal_foot_lift_cm": [
+          4.57,
+          2.0
+        ]
+      },
+      "stage": "train_langzi_tiqiu_10000_seed2",
+      "train_result": "OK"
+    }
+  ],
+  "external_motion_replays": [],
+  "videos": [
+    {
+      "title": null,
+      "video": "/root/mozi_data/videos/mujoco_typical_failure_hiphop_iter10000_S3d.mp4",
+      "onnx_sha256": "9e4b705279bbec0d18788a52f7c6df3661840ca8cb02ea2d3cd71e37e21525ca",
+      "external_motion": null,
+      "frames": [
+        {
+          "step": 0,
+          "joint_mae_rad": 0.0019063064665101822,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 0.532796578902051,
+          "fallen": false
+        },
+        {
+          "step": 1,
+          "joint_mae_rad": 0.0029756491738051945,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 0.41061586567623864,
+          "fallen": false
+        },
+        {
+          "step": 2,
+          "joint_mae_rad": 0.004660206008598382,
+          "worst_joint": "head",
+          "worst_joint_deg": 0.7819088909084972,
+          "fallen": false
+        },
+        {
+          "step": 3,
+          "joint_mae_rad": 0.007710906299835255,
+          "worst_joint": "head",
+          "worst_joint_deg": 1.4845368327401374,
+          "fallen": false
+        },
+        {
+          "step": 4,
+          "joint_mae_rad": 0.011087138896199633,
+          "worst_joint": "head",
+          "worst_joint_deg": 2.18966681364064,
+          "fallen": false
+        },
+        {
+          "step": 5,
+          "joint_mae_rad": 0.013111478481001419,
+          "worst_joint": "head",
+          "worst_joint_deg": 2.7876910359985274,
+          "fallen": false
+        },
+        {
+          "step": 6,
+          "joint_mae_rad": 0.014790407068546098,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.2341558185182473,
+          "fallen": false
+        },
+        {
+          "step": 7,
+          "joint_mae_rad": 0.016482470225601804,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.485947522228687,
+          "fallen": false
+        },
+        {
+          "step": 8,
+          "joint_mae_rad": 0.018660167428881182,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.6425111639384102,
+          "fallen": false
+        },
+        {
+          "step": 9,
+          "joint_mae_rad": 0.020175153202974413,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.716376493656144,
+          "fallen": false
+        },
+        {
+          "step": 10,
+          "joint_mae_rad": 0.02159650534767519,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.6992873905531507,
+          "fallen": false
+        },
+        {
+          "step": 11,
+          "joint_mae_rad": 0.023307093024987933,
+          "worst_joint": "head",
+          "worst_joint_deg": 3.7366483660066443,
+          "fallen": false
+        },
+        {
+          "step": 12,
+          "joint_mae_rad": 0.024763648549375253,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 3.8591319773123502,
+          "fallen": false
+        },
+        {
+          "step": 13,
+          "joint_mae_rad": 0.026199705309432376,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 4.359890414726125,
+          "fallen": false
+        },
+        {
+          "step": 14,
+          "joint_mae_rad": 0.027251316212116312,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 4.676825069067064,
+          "fallen": false
+        },
+        {
+          "step": 15,
+          "joint_mae_rad": 0.028268704004105902,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 5.0219566058183105,
+          "fallen": false
+        },
+        {
+          "step": 16,
+          "joint_mae_rad": 0.030087384788645,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 5.456750131452075,
+          "fallen": false
+        },
+        {
+          "step": 17,
+          "joint_mae_rad": 0.0319167816505319,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 5.734517706984642,
+          "fallen": false
+        },
+        {
+          "step": 18,
+          "joint_mae_rad": 0.033739897499082426,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 6.14000310538766,
+          "fallen": false
+        },
+        {
+          "step": 19,
+          "joint_mae_rad": 0.034368905978143995,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 6.375319582920807,
+          "fallen": false
+        },
+        {
+          "step": 20,
+          "joint_mae_rad": 0.03496214694650703,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 6.471965862022484,
+          "fallen": false
+        },
+        {
+          "step": 21,
+          "joint_mae_rad": 0.03568447034665303,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 6.625377872035445,
+          "fallen": false
+        },
+        {
+          "step": 22,
+          "joint_mae_rad": 0.036008588731844725,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 6.736522336874517,
+          "fallen": false
+        },
+        {
+          "step": 23,
+          "joint_mae_rad": 0.03731393772291158,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 7.259061971107405,
+          "fallen": false
+        },
+        {
+          "step": 24,
+          "joint_mae_rad": 0.038174769441185356,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 7.550243552339504,
+          "fallen": false
+        },
+        {
+          "step": 25,
+          "joint_mae_rad": 0.03843847581524944,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 7.786353752386309,
+          "fallen": false
+        },
+        {
+          "step": 26,
+          "joint_mae_rad": 0.03895970791980523,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 8.194685654761303,
+          "fallen": false
+        },
+        {
+          "step": 27,
+          "joint_mae_rad": 0.03983138771845933,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 8.51932678929561,
+          "fallen": false
+        },
+        {
+          "step": 28,
+          "joint_mae_rad": 0.04037478432822957,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 8.630603710689162,
+          "fallen": false
+        },
+        {
+          "step": 29,
+          "joint_mae_rad": 0.04110764281194253,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 8.545204722206046,
+          "fallen": false
+        },
+        {
+          "step": 30,
+          "joint_mae_rad": 0.04207051821917892,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 8.772974642511036,
+          "fallen": false
+        },
+        {
+          "step": 31,
+          "joint_mae_rad": 0.04300402147677434,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 9.085890342047112,
+          "fallen": false
+        },
+        {
+          "step": 32,
+          "joint_mae_rad": 0.04402696887962618,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 9.495240511176904,
+          "fallen": false
+        },
+        {
+          "step": 33,
+          "joint_mae_rad": 0.04470874857429037,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 9.77891982060486,
+          "fallen": false
+        },
+        {
+          "step": 34,
+          "joint_mae_rad": 0.0454274271352531,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 10.195362065501953,
+          "fallen": false
+        },
+        {
+          "step": 35,
+          "joint_mae_rad": 0.04642328436596008,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 10.35251566565821,
+          "fallen": false
+        },
+        {
+          "step": 36,
+          "joint_mae_rad": 0.04771651767744635,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 10.70246188447868,
+          "fallen": false
+        },
+        {
+          "step": 37,
+          "joint_mae_rad": 0.048621913569545434,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 11.074161213277124,
+          "fallen": false
+        },
+        {
+          "step": 38,
+          "joint_mae_rad": 0.04959738915586959,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 11.516632966729563,
+          "fallen": false
+        },
+        {
+          "step": 39,
+          "joint_mae_rad": 0.050079094196095894,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 11.81556988652179,
+          "fallen": false
+        },
+        {
+          "step": 40,
+          "joint_mae_rad": 0.05091461546991458,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 12.235135575971297,
+          "fallen": false
+        },
+        {
+          "step": 41,
+          "joint_mae_rad": 0.052258938556721785,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 12.509693795900985,
+          "fallen": false
+        },
+        {
+          "step": 42,
+          "joint_mae_rad": 0.053040751641163134,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 12.874196104482156,
+          "fallen": false
+        },
+        {
+          "step": 43,
+          "joint_mae_rad": 0.05366886286434829,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.030792947342645,
+          "fallen": false
+        },
+        {
+          "step": 44,
+          "joint_mae_rad": 0.05376162460849375,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.133579799544046,
+          "fallen": false
+        },
+        {
+          "step": 45,
+          "joint_mae_rad": 0.05352620323240111,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.065132340721235,
+          "fallen": false
+        },
+        {
+          "step": 46,
+          "joint_mae_rad": 0.054719664644747285,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.16987592556722,
+          "fallen": false
+        },
+        {
+          "step": 47,
+          "joint_mae_rad": 0.05521598720717278,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.365485051382729,
+          "fallen": false
+        },
+        {
+          "step": 48,
+          "joint_mae_rad": 0.05502897603982454,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.184932354273043,
+          "fallen": false
+        },
+        {
+          "step": 49,
+          "joint_mae_rad": 0.0549703523138906,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.376155189438336,
+          "fallen": false
+        },
+        {
+          "step": 50,
+          "joint_mae_rad": 0.055611321681518694,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.319945684963548,
+          "fallen": false
+        },
+        {
+          "step": 51,
+          "joint_mae_rad": 0.05683900377964026,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.578657464505145,
+          "fallen": false
+        },
+        {
+          "step": 52,
+          "joint_mae_rad": 0.05725471690560879,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.513209218009315,
+          "fallen": false
+        },
+        {
+          "step": 53,
+          "joint_mae_rad": 0.057571274556377436,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.562746849460199,
+          "fallen": false
+        },
+        {
+          "step": 54,
+          "joint_mae_rad": 0.05766415728832992,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.47124574795515,
+          "fallen": false
+        },
+        {
+          "step": 55,
+          "joint_mae_rad": 0.06063890199493628,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.565313057703204,
+          "fallen": false
+        },
+        {
+          "step": 56,
+          "joint_mae_rad": 0.06281734270661125,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 13.336775930824743,
+          "fallen": false
+        },
+        {
+          "step": 57,
+          "joint_mae_rad": 0.06349116737554637,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.267587121756089,
+          "fallen": false
+        },
+        {
+          "step": 58,
+          "joint_mae_rad": 0.06417793564251684,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.325011867228364,
+          "fallen": false
+        },
+        {
+          "step": 59,
+          "joint_mae_rad": 0.06615594167182622,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.44627630921819,
+          "fallen": false
+        },
+        {
+          "step": 60,
+          "joint_mae_rad": 0.06822854224353547,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.587788168900106,
+          "fallen": false
+        },
+        {
+          "step": 61,
+          "joint_mae_rad": 0.07012732696737045,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.49059846893676,
+          "fallen": false
+        },
+        {
+          "step": 62,
+          "joint_mae_rad": 0.0725987213888456,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.68972126963585,
+          "fallen": false
+        },
+        {
+          "step": 63,
+          "joint_mae_rad": 0.07370954940032798,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 13.370425511889456,
+          "fallen": false
+        },
+        {
+          "step": 64,
+          "joint_mae_rad": 0.07613819373615024,
+          "worst_joint": "right_ankle_pitch",
+          "worst_joint_deg": 12.988622145975624,
+          "fallen": false
+        },
+        {
+          "step": 65,
+          "joint_mae_rad": 0.08022714954536965,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 13.618472966926436,
+          "fallen": false
+        },
+        {
+          "step": 66,
+          "joint_mae_rad": 0.08468889597923727,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 14.998625964245255,
+          "fallen": false
+        },
+        {
+          "step": 67,
+          "joint_mae_rad": 0.0884314173532546,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 16.433255699555218,
+          "fallen": false
+        },
+        {
+          "step": 68,
+          "joint_mae_rad": 0.0930001958540012,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 18.26982150882711,
+          "fallen": false
+        },
+        {
+          "step": 69,
+          "joint_mae_rad": 0.09715313189853234,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 19.879634696316096,
+          "fallen": false
+        },
+        {
+          "step": 70,
+          "joint_mae_rad": 0.10204426905729325,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 21.560400787171837,
+          "fallen": false
+        },
+        {
+          "step": 71,
+          "joint_mae_rad": 0.10861598766866798,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 23.389895355391015,
+          "fallen": false
+        },
+        {
+          "step": 72,
+          "joint_mae_rad": 0.11442898133739003,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 25.02989949896983,
+          "fallen": false
+        },
+        {
+          "step": 73,
+          "joint_mae_rad": 0.12018484807574115,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 26.627922590548692,
+          "fallen": false
+        },
+        {
+          "step": 74,
+          "joint_mae_rad": 0.1251760625753781,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 28.26381238770788,
+          "fallen": false
+        },
+        {
+          "step": 75,
+          "joint_mae_rad": 0.1316036120981306,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 29.755081061594286,
+          "fallen": false
+        },
+        {
+          "step": 76,
+          "joint_mae_rad": 0.13716160484344767,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 31.5823208378229,
+          "fallen": false
+        },
+        {
+          "step": 77,
+          "joint_mae_rad": 0.14347163210146832,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 33.195484131134656,
+          "fallen": false
+        },
+        {
+          "step": 78,
+          "joint_mae_rad": 0.15042323596968354,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 34.79257151415967,
+          "fallen": false
+        },
+        {
+          "step": 79,
+          "joint_mae_rad": 0.15760276075792307,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 36.04280920306483,
+          "fallen": false
+        },
+        {
+          "step": 80,
+          "joint_mae_rad": 0.16660907590927812,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 37.38535146889687,
+          "fallen": false
+        },
+        {
+          "step": 81,
+          "joint_mae_rad": 0.17435340084540418,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 38.63271190649184,
+          "fallen": false
+        },
+        {
+          "step": 82,
+          "joint_mae_rad": 0.18111675485799666,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 39.37606463118636,
+          "fallen": false
+        },
+        {
+          "step": 83,
+          "joint_mae_rad": 0.18757297451975946,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 40.11070642223686,
+          "fallen": false
+        },
+        {
+          "step": 84,
+          "joint_mae_rad": 0.1968780395124108,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 40.804067175773675,
+          "fallen": false
+        },
+        {
+          "step": 85,
+          "joint_mae_rad": 0.20961170449935512,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.47371890222247,
+          "fallen": false
+        },
+        {
+          "step": 86,
+          "joint_mae_rad": 0.22419208359147835,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 42.05293277174801,
+          "fallen": false
+        },
+        {
+          "step": 87,
+          "joint_mae_rad": 0.23751107035469032,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 42.11266305547347,
+          "fallen": true
+        },
+        {
+          "step": 88,
+          "joint_mae_rad": 0.2448431204242503,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.77449693838668,
+          "fallen": true
+        },
+        {
+          "step": 89,
+          "joint_mae_rad": 0.2481067936804107,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.746375263761976,
+          "fallen": true
+        },
+        {
+          "step": 90,
+          "joint_mae_rad": 0.24992813407894152,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.42418511991997,
+          "fallen": true
+        },
+        {
+          "step": 91,
+          "joint_mae_rad": 0.24941700159764027,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.50985133179549,
+          "fallen": true
+        },
+        {
+          "step": 92,
+          "joint_mae_rad": 0.24965151276108413,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.627557994295465,
+          "fallen": true
+        },
+        {
+          "step": 93,
+          "joint_mae_rad": 0.2508572733334728,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 42.1003380632917,
+          "fallen": true
+        },
+        {
+          "step": 94,
+          "joint_mae_rad": 0.24525914361547518,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 41.62065685900354,
+          "fallen": true
+        },
+        {
+          "step": 95,
+          "joint_mae_rad": 0.23601369264723532,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 39.215446938173805,
+          "fallen": true
+        },
+        {
+          "step": 96,
+          "joint_mae_rad": 0.2365072877520052,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 35.48142720420349,
+          "fallen": true
+        },
+        {
+          "step": 97,
+          "joint_mae_rad": 0.24170964822242968,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 31.877862700361767,
+          "fallen": true
+        },
+        {
+          "step": 98,
+          "joint_mae_rad": 0.24885714747618712,
+          "worst_joint": "left_knee",
+          "worst_joint_deg": 29.53965074012995,
+          "fallen": true
+        },
+        {
+          "step": 99,
+          "joint_mae_rad": 0.2554401630539747,
+          "worst_joint": "head",
+          "worst_joint_deg": 28.821326234960008,
+          "fallen": true
+        },
+        {
+          "step": 100,
+          "joint_mae_rad": 0.25862640585809965,
+          "worst_joint": "head",
+          "worst_joint_deg": 28.98009601355968,
+          "fallen": true
+        },
+        {
+          "step": 101,
+          "joint_mae_rad": 0.25785876545681435,
+          "worst_joint": "head",
+          "worst_joint_deg": 29.201921343215147,
+          "fallen": true
+        },
+        {
+          "step": 102,
+          "joint_mae_rad": 0.25352834550135495,
+          "worst_joint": "head",
+          "worst_joint_deg": 29.85977405913598,
+          "fallen": true
+        },
+        {
+          "step": 103,
+          "joint_mae_rad": 0.24722300843350892,
+          "worst_joint": "head",
+          "worst_joint_deg": 31.023933951783828,
+          "fallen": true
+        },
+        {
+          "step": 104,
+          "joint_mae_rad": 0.24158914821339023,
+          "worst_joint": "head",
+          "worst_joint_deg": 32.4440728747881,
+          "fallen": true
+        },
+        {
+          "step": 105,
+          "joint_mae_rad": 0.2420579099304614,
+          "worst_joint": "head",
+          "worst_joint_deg": 34.15751650331098,
+          "fallen": true
+        },
+        {
+          "step": 106,
+          "joint_mae_rad": 0.2468935490080418,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.292679370251804,
+          "fallen": true
+        },
+        {
+          "step": 107,
+          "joint_mae_rad": 0.25572689431513995,
+          "worst_joint": "head",
+          "worst_joint_deg": 38.44408542098818,
+          "fallen": true
+        },
+        {
+          "step": 108,
+          "joint_mae_rad": 0.26434551821737984,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.999645791884795,
+          "fallen": true
+        },
+        {
+          "step": 109,
+          "joint_mae_rad": 0.27185953783596783,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.60087420958225,
+          "fallen": true
+        },
+        {
+          "step": 110,
+          "joint_mae_rad": 0.2766428401825334,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.56421746554233,
+          "fallen": true
+        },
+        {
+          "step": 111,
+          "joint_mae_rad": 0.27844846384348726,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.378618931748875,
+          "fallen": true
+        },
+        {
+          "step": 112,
+          "joint_mae_rad": 0.27661227013007417,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.02082310246942,
+          "fallen": true
+        },
+        {
+          "step": 113,
+          "joint_mae_rad": 0.27306534955849276,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.48502830077212,
+          "fallen": true
+        },
+        {
+          "step": 114,
+          "joint_mae_rad": 0.27008785182053796,
+          "worst_joint": "head",
+          "worst_joint_deg": 38.698319498736375,
+          "fallen": true
+        },
+        {
+          "step": 115,
+          "joint_mae_rad": 0.2653234588242377,
+          "worst_joint": "head",
+          "worst_joint_deg": 37.647880809745324,
+          "fallen": true
+        },
+        {
+          "step": 116,
+          "joint_mae_rad": 0.26219376005627826,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.81689662715914,
+          "fallen": true
+        },
+        {
+          "step": 117,
+          "joint_mae_rad": 0.2614561654985361,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.50037281353751,
+          "fallen": true
+        },
+        {
+          "step": 118,
+          "joint_mae_rad": 0.26136048427450137,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.4611458771937,
+          "fallen": true
+        },
+        {
+          "step": 119,
+          "joint_mae_rad": 0.26090811289468835,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.577709545876786,
+          "fallen": true
+        },
+        {
+          "step": 120,
+          "joint_mae_rad": 0.2594599051737488,
+          "worst_joint": "head",
+          "worst_joint_deg": 36.936790037210024,
+          "fallen": true
+        },
+        {
+          "step": 121,
+          "joint_mae_rad": 0.25802832232566636,
+          "worst_joint": "head",
+          "worst_joint_deg": 37.596739519478575,
+          "fallen": true
+        },
+        {
+          "step": 122,
+          "joint_mae_rad": 0.25506856449611665,
+          "worst_joint": "head",
+          "worst_joint_deg": 38.278922021951544,
+          "fallen": true
+        },
+        {
+          "step": 123,
+          "joint_mae_rad": 0.25115028533879813,
+          "worst_joint": "head",
+          "worst_joint_deg": 38.792510021955614,
+          "fallen": true
+        },
+        {
+          "step": 124,
+          "joint_mae_rad": 0.2470120842262299,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.16020989351369,
+          "fallen": true
+        },
+        {
+          "step": 125,
+          "joint_mae_rad": 0.23996825363997018,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.43687523527331,
+          "fallen": true
+        },
+        {
+          "step": 126,
+          "joint_mae_rad": 0.23075488958287715,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.68478816279151,
+          "fallen": true
+        },
+        {
+          "step": 127,
+          "joint_mae_rad": 0.2200662033685814,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.8352637509587,
+          "fallen": true
+        },
+        {
+          "step": 128,
+          "joint_mae_rad": 0.21149711282945952,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.792449761627175,
+          "fallen": true
+        },
+        {
+          "step": 129,
+          "joint_mae_rad": 0.20284242664467553,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.66375248316885,
+          "fallen": true
+        },
+        {
+          "step": 130,
+          "joint_mae_rad": 0.1996266180106654,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.592783303526105,
+          "fallen": true
+        },
+        {
+          "step": 131,
+          "joint_mae_rad": 0.19809896492843626,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.54634028056553,
+          "fallen": true
+        },
+        {
+          "step": 132,
+          "joint_mae_rad": 0.2034682123978072,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.556965996784065,
+          "fallen": true
+        },
+        {
+          "step": 133,
+          "joint_mae_rad": 0.2153529380307793,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.72377573441154,
+          "fallen": true
+        },
+        {
+          "step": 134,
+          "joint_mae_rad": 0.2266830445363729,
+          "worst_joint": "head",
+          "worst_joint_deg": 39.86635432558057,
+          "fallen": true
+        },
+        {
+          "step": 135,
+          "joint_mae_rad": 0.23532190284350527,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.00502791441104,
+          "fallen": true
+        },
+        {
+          "step": 136,
+          "joint_mae_rad": 0.24552548149677728,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.143633108406114,
+          "fallen": true
+        },
+        {
+          "step": 137,
+          "joint_mae_rad": 0.25539780537471996,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.143685442378526,
+          "fallen": true
+        },
+        {
+          "step": 138,
+          "joint_mae_rad": 0.263507139827911,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.153393949696635,
+          "fallen": true
+        },
+        {
+          "step": 139,
+          "joint_mae_rad": 0.27321289396617027,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.24037264178237,
+          "fallen": true
+        },
+        {
+          "step": 140,
+          "joint_mae_rad": 0.28257788119521143,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.33985697994554,
+          "fallen": true
+        },
+        {
+          "step": 141,
+          "joint_mae_rad": 0.2922640551999482,
+          "worst_joint": "head",
+          "worst_joint_deg": 40.40001818861925,
+          "fallen": true
+        },
+        {
+          "step": 142,
+          "joint_mae_rad": 0.3020814866737096,
+          "worst_joint": "left_hip_roll",
+          "worst_joint_deg": 40.66531674496778,
+          "fallen": true
+        },
+        {
+          "step": 143,
+          "joint_mae_rad": 0.31183938514994375,
+          "worst_joint": "left_hip_roll",
+          "worst_joint_deg": 40.71458049116865,
+          "fallen": true
+        },
+        {
+          "step": 144,
+          "joint_mae_rad": 0.31789211783146837,
+          "worst_joint": "left_hip_roll",
+          "worst_joint_deg": 40.577261069709174,
+          "fallen": true
+        },
+        {
+          "step": 145,
+          "joint_mae_rad": 0.31927195956664056,
+          "worst_joint": "right_elbow",
+          "worst_joint_deg": 42.342289031010885,
+          "fallen": true
+        },
+        {
+          "step": 146,
+          "joint_mae_rad": 0.3198535297622739,
+          "worst_joint": "right_elbow",
+          "worst_joint_deg": 45.02683263110618,
+          "fallen": true
+        },
+        {
+          "step": 147,
+          "joint_mae_rad": 0.3241851245399423,
+          "worst_joint": "right_elbow",
+          "worst_joint_deg": 48.08220257077915,
+          "fallen": true
+        }
+      ],
+      "falls": null,
+      "first_fall": null,
+      "completed": null,
+      "joint_mae_rad_mean": null
+    },
+    {
+      "title": null,
+      "video": "/root/mozi_data/videos/mujoco_typical_failure_popping_iter10000_S3d.mp4",
+      "onnx_sha256": "50f2b94e32cfc6d796b59b87cbd8c8b8c59d0cd795d6523a64f27e89de35f3d3",
+      "external_motion": null,
+      "frames": [
+        {
+          "step": 412,
+          "joint_mae_rad": 0.11152974971126185,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 17.175759386189494,
+          "fallen": false
+        },
+        {
+          "step": 413,
+          "joint_mae_rad": 0.11961527375173231,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 19.64632039858999,
+          "fallen": false
+        },
+        {
+          "step": 414,
+          "joint_mae_rad": 0.12699037158771814,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 21.80626217357294,
+          "fallen": false
+        },
+        {
+          "step": 415,
+          "joint_mae_rad": 0.13052059021276322,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 24.007425000344796,
+          "fallen": false
+        },
+        {
+          "step": 416,
+          "joint_mae_rad": 0.12943017744544988,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 26.319366146992294,
+          "fallen": false
+        },
+        {
+          "step": 417,
+          "joint_mae_rad": 0.12667006792052057,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 28.06791335721577,
+          "fallen": false
+        },
+        {
+          "step": 418,
+          "joint_mae_rad": 0.12227535033920639,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 29.620054312829055,
+          "fallen": false
+        },
+        {
+          "step": 419,
+          "joint_mae_rad": 0.11640912130476294,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 30.65335142832943,
+          "fallen": false
+        },
+        {
+          "step": 420,
+          "joint_mae_rad": 0.11081211725734245,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 31.497385990211786,
+          "fallen": false
+        },
+        {
+          "step": 421,
+          "joint_mae_rad": 0.10775363763189232,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 33.091466785969466,
+          "fallen": false
+        },
+        {
+          "step": 422,
+          "joint_mae_rad": 0.10930608076408659,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 35.36105450076767,
+          "fallen": false
+        },
+        {
+          "step": 423,
+          "joint_mae_rad": 0.1143097432546283,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 37.76662862557783,
+          "fallen": false
+        },
+        {
+          "step": 424,
+          "joint_mae_rad": 0.1255466878784402,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 39.933843791127586,
+          "fallen": false
+        },
+        {
+          "step": 425,
+          "joint_mae_rad": 0.132059219344506,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 41.07274054758046,
+          "fallen": false
+        },
+        {
+          "step": 426,
+          "joint_mae_rad": 0.13624169547162213,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 41.70355192915284,
+          "fallen": false
+        },
+        {
+          "step": 427,
+          "joint_mae_rad": 0.13821606929217875,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 41.60052037100757,
+          "fallen": false
+        },
+        {
+          "step": 428,
+          "joint_mae_rad": 0.134883947410491,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 40.925705680361105,
+          "fallen": false
+        },
+        {
+          "step": 429,
+          "joint_mae_rad": 0.1309958931879736,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 39.46187183519563,
+          "fallen": false
+        },
+        {
+          "step": 430,
+          "joint_mae_rad": 0.12569529435730212,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 37.56605297556379,
+          "fallen": false
+        },
+        {
+          "step": 431,
+          "joint_mae_rad": 0.1265508675026517,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 36.08179051660875,
+          "fallen": false
+        },
+        {
+          "step": 432,
+          "joint_mae_rad": 0.13180347972050793,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 33.784489677829654,
+          "fallen": false
+        },
+        {
+          "step": 433,
+          "joint_mae_rad": 0.13028974523126957,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 30.646831621728403,
+          "fallen": false
+        },
+        {
+          "step": 434,
+          "joint_mae_rad": 0.12493898099884752,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 27.23466012015155,
+          "fallen": false
+        },
+        {
+          "step": 435,
+          "joint_mae_rad": 0.1271906482649046,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 24.38614637616751,
+          "fallen": false
+        },
+        {
+          "step": 436,
+          "joint_mae_rad": 0.13500001238061754,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 22.201292372143154,
+          "fallen": false
+        },
+        {
+          "step": 437,
+          "joint_mae_rad": 0.1476068066272835,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 20.678293278410763,
+          "fallen": false
+        },
+        {
+          "step": 438,
+          "joint_mae_rad": 0.16701343601070004,
+          "worst_joint": "left_ankle_pitch",
+          "worst_joint_deg": 19.509022449043822,
+          "fallen": false
+        },
+        {
+          "step": 439,
+          "joint_mae_rad": 0.1902243094299526,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 25.15992965723585,
+          "fallen": false
+        },
+        {
+          "step": 440,
+          "joint_mae_rad": 0.21225194853402476,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 31.39494634526587,
+          "fallen": false
+        },
+        {
+          "step": 441,
+          "joint_mae_rad": 0.2235208800447758,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 35.416061322463214,
+          "fallen": false
+        },
+        {
+          "step": 442,
+          "joint_mae_rad": 0.22953931888129497,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 37.13253272363048,
+          "fallen": false
+        },
+        {
+          "step": 443,
+          "joint_mae_rad": 0.2442518271566594,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 39.18884509144506,
+          "fallen": false
+        },
+        {
+          "step": 444,
+          "joint_mae_rad": 0.2569640897259534,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 40.816322605235925,
+          "fallen": false
+        },
+        {
+          "step": 445,
+          "joint_mae_rad": 0.2713321773466153,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 43.191978378568635,
+          "fallen": false
+        },
+        {
+          "step": 446,
+          "joint_mae_rad": 0.2961462723965687,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 48.18107259612086,
+          "fallen": false
+        },
+        {
+          "step": 447,
+          "joint_mae_rad": 0.3290971125885652,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 54.687823642936365,
+          "fallen": false
+        },
+        {
+          "step": 448,
+          "joint_mae_rad": 0.35455570808605336,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 60.49944153090599,
+          "fallen": false
+        },
+        {
+          "step": 449,
+          "joint_mae_rad": 0.3702313076402461,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 63.204473518988664,
+          "fallen": false
+        },
+        {
+          "step": 450,
+          "joint_mae_rad": 0.3778724470767126,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 63.897476862699364,
+          "fallen": false
+        },
+        {
+          "step": 451,
+          "joint_mae_rad": 0.3841677160741049,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 65.23759864745548,
+          "fallen": false
+        },
+        {
+          "step": 452,
+          "joint_mae_rad": 0.39065602774684605,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 68.23454202486079,
+          "fallen": false
+        },
+        {
+          "step": 453,
+          "joint_mae_rad": 0.3979299523367204,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 72.5152525753752,
+          "fallen": false
+        },
+        {
+          "step": 454,
+          "joint_mae_rad": 0.4045923841029162,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 76.69735213673128,
+          "fallen": false
+        },
+        {
+          "step": 455,
+          "joint_mae_rad": 0.40763948795147786,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 79.20717019190101,
+          "fallen": false
+        },
+        {
+          "step": 456,
+          "joint_mae_rad": 0.40626930116250753,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 79.83457270507282,
+          "fallen": false
+        },
+        {
+          "step": 457,
+          "joint_mae_rad": 0.405146488526842,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 80.45299650733695,
+          "fallen": false
+        },
+        {
+          "step": 458,
+          "joint_mae_rad": 0.4073539180471582,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 81.72005392088117,
+          "fallen": false
+        },
+        {
+          "step": 459,
+          "joint_mae_rad": 0.41067271264958344,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 83.5352970832018,
+          "fallen": false
+        },
+        {
+          "step": 460,
+          "joint_mae_rad": 0.4130705352054112,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 85.43670285098875,
+          "fallen": false
+        },
+        {
+          "step": 461,
+          "joint_mae_rad": 0.4145011056918833,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 87.01783116063137,
+          "fallen": false
+        },
+        {
+          "step": 462,
+          "joint_mae_rad": 0.41509273958974086,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 88.09243927490942,
+          "fallen": false
+        },
+        {
+          "step": 463,
+          "joint_mae_rad": 0.41533706170887,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 88.48445308602751,
+          "fallen": false
+        },
+        {
+          "step": 464,
+          "joint_mae_rad": 0.41628536234674357,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 88.73478198132287,
+          "fallen": false
+        },
+        {
+          "step": 465,
+          "joint_mae_rad": 0.4180939799436196,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 89.3267793132387,
+          "fallen": false
+        },
+        {
+          "step": 466,
+          "joint_mae_rad": 0.4211057231643614,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 89.74666294763199,
+          "fallen": false
+        },
+        {
+          "step": 467,
+          "joint_mae_rad": 0.4235894979245178,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 90.16032040936868,
+          "fallen": false
+        },
+        {
+          "step": 468,
+          "joint_mae_rad": 0.42496095022232916,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 90.52422035342008,
+          "fallen": false
+        },
+        {
+          "step": 469,
+          "joint_mae_rad": 0.4267074177085147,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 90.51967707014262,
+          "fallen": false
+        },
+        {
+          "step": 470,
+          "joint_mae_rad": 0.4294083652516722,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 90.54715904988494,
+          "fallen": false
+        },
+        {
+          "step": 471,
+          "joint_mae_rad": 0.4349427776461126,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 90.58780317869851,
+          "fallen": false
+        },
+        {
+          "step": 472,
+          "joint_mae_rad": 0.441951330459016,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 91.06120437345476,
+          "fallen": false
+        },
+        {
+          "step": 473,
+          "joint_mae_rad": 0.4488171102552359,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 91.68726619081819,
+          "fallen": false
+        },
+        {
+          "step": 474,
+          "joint_mae_rad": 0.45356467916975474,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 92.25676855661317,
+          "fallen": false
+        },
+        {
+          "step": 475,
+          "joint_mae_rad": 0.45804586911550965,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 93.02667237477972,
+          "fallen": false
+        },
+        {
+          "step": 476,
+          "joint_mae_rad": 0.4616798616780552,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 93.73317234801249,
+          "fallen": false
+        },
+        {
+          "step": 477,
+          "joint_mae_rad": 0.4638931160485129,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 94.26613305879039,
+          "fallen": false
+        },
+        {
+          "step": 478,
+          "joint_mae_rad": 0.4643962239900604,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 94.77962749569356,
+          "fallen": false
+        },
+        {
+          "step": 479,
+          "joint_mae_rad": 0.46210847827177043,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.26548599150932,
+          "fallen": false
+        },
+        {
+          "step": 480,
+          "joint_mae_rad": 0.4579666742967326,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.64374096033985,
+          "fallen": false
+        },
+        {
+          "step": 481,
+          "joint_mae_rad": 0.4511954246570877,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.89012139052372,
+          "fallen": false
+        },
+        {
+          "step": 482,
+          "joint_mae_rad": 0.44367006890939054,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.82233859637374,
+          "fallen": false
+        },
+        {
+          "step": 483,
+          "joint_mae_rad": 0.4357508813067101,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.80292213733982,
+          "fallen": false
+        },
+        {
+          "step": 484,
+          "joint_mae_rad": 0.43051414608885746,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 95.8694472423427,
+          "fallen": false
+        },
+        {
+          "step": 485,
+          "joint_mae_rad": 0.42420209584516033,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 96.16810315461221,
+          "fallen": false
+        },
+        {
+          "step": 486,
+          "joint_mae_rad": 0.41785486975056013,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 96.66206166648583,
+          "fallen": false
+        },
+        {
+          "step": 487,
+          "joint_mae_rad": 0.41102939804551425,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 97.3333988743084,
+          "fallen": false
+        },
+        {
+          "step": 488,
+          "joint_mae_rad": 0.4049501206620989,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 98.01709411773956,
+          "fallen": false
+        },
+        {
+          "step": 489,
+          "joint_mae_rad": 0.4069176856817625,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 98.74487466094344,
+          "fallen": false
+        },
+        {
+          "step": 490,
+          "joint_mae_rad": 0.40921355130321846,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 99.63412152972536,
+          "fallen": false
+        },
+        {
+          "step": 491,
+          "joint_mae_rad": 0.41243634448580874,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 100.7131031086809,
+          "fallen": false
+        },
+        {
+          "step": 492,
+          "joint_mae_rad": 0.4211031240699747,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 102.04898900952304,
+          "fallen": false
+        },
+        {
+          "step": 493,
+          "joint_mae_rad": 0.4338066202250545,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 103.70169419843853,
+          "fallen": false
+        },
+        {
+          "step": 494,
+          "joint_mae_rad": 0.4455528341542841,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 105.60535255475331,
+          "fallen": false
+        },
+        {
+          "step": 495,
+          "joint_mae_rad": 0.45715387095707694,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 107.89362944373525,
+          "fallen": false
+        },
+        {
+          "step": 496,
+          "joint_mae_rad": 0.4688918150745394,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 110.81894417516224,
+          "fallen": false
+        },
+        {
+          "step": 497,
+          "joint_mae_rad": 0.4803611826987439,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 113.822871825378,
+          "fallen": false
+        },
+        {
+          "step": 498,
+          "joint_mae_rad": 0.4903624283578603,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 116.71455593102,
+          "fallen": false
+        },
+        {
+          "step": 499,
+          "joint_mae_rad": 0.5004957485312992,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 119.44950401360292,
+          "fallen": false
+        },
+        {
+          "step": 500,
+          "joint_mae_rad": 0.5096078192510377,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 121.93510201204181,
+          "fallen": false
+        },
+        {
+          "step": 501,
+          "joint_mae_rad": 0.5182656398339197,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 124.78159899232607,
+          "fallen": false
+        },
+        {
+          "step": 502,
+          "joint_mae_rad": 0.527876052688495,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 127.70765767043707,
+          "fallen": false
+        },
+        {
+          "step": 503,
+          "joint_mae_rad": 0.5432114850928659,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 130.85775549284338,
+          "fallen": false
+        },
+        {
+          "step": 504,
+          "joint_mae_rad": 0.559597429703112,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 133.8558879322578,
+          "fallen": false
+        },
+        {
+          "step": 505,
+          "joint_mae_rad": 0.5753230139647004,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 136.6503337572184,
+          "fallen": false
+        },
+        {
+          "step": 506,
+          "joint_mae_rad": 0.5904968142264471,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 139.44026503597425,
+          "fallen": false
+        },
+        {
+          "step": 507,
+          "joint_mae_rad": 0.6044991951434382,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 142.1723398368238,
+          "fallen": false
+        },
+        {
+          "step": 508,
+          "joint_mae_rad": 0.6192470203255764,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 145.40490163453293,
+          "fallen": false
+        },
+        {
+          "step": 509,
+          "joint_mae_rad": 0.6342794947647207,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 148.58951392605286,
+          "fallen": false
+        },
+        {
+          "step": 510,
+          "joint_mae_rad": 0.6469625907890475,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 151.81906837335464,
+          "fallen": false
+        },
+        {
+          "step": 511,
+          "joint_mae_rad": 0.658824369092498,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 154.79988189194,
+          "fallen": false
+        },
+        {
+          "step": 512,
+          "joint_mae_rad": 0.6699982234353999,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 157.74195763393382,
+          "fallen": false
+        },
+        {
+          "step": 513,
+          "joint_mae_rad": 0.6793801579232184,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 160.89546258364004,
+          "fallen": false
+        },
+        {
+          "step": 514,
+          "joint_mae_rad": 0.6875650921161154,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 164.0669502812723,
+          "fallen": false
+        },
+        {
+          "step": 515,
+          "joint_mae_rad": 0.6952756650982157,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.19852908172723,
+          "fallen": false
+        },
+        {
+          "step": 516,
+          "joint_mae_rad": 0.701966096133763,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 170.28324125659108,
+          "fallen": false
+        },
+        {
+          "step": 517,
+          "joint_mae_rad": 0.7091598931185226,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 173.37734026078633,
+          "fallen": false
+        },
+        {
+          "step": 518,
+          "joint_mae_rad": 0.714646485059748,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 176.15623292023196,
+          "fallen": false
+        },
+        {
+          "step": 519,
+          "joint_mae_rad": 0.7180285649888525,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 178.48174223727025,
+          "fallen": false
+        },
+        {
+          "step": 520,
+          "joint_mae_rad": 0.7201427989047473,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.03161750435018,
+          "fallen": false
+        },
+        {
+          "step": 521,
+          "joint_mae_rad": 0.7227504713047113,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.0118341933154,
+          "fallen": false
+        },
+        {
+          "step": 522,
+          "joint_mae_rad": 0.7236639594634624,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.8474417502588,
+          "fallen": false
+        },
+        {
+          "step": 523,
+          "joint_mae_rad": 0.7241155957650656,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 182.2089089785862,
+          "fallen": false
+        },
+        {
+          "step": 524,
+          "joint_mae_rad": 0.7243195533429684,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 182.11325223209622,
+          "fallen": false
+        },
+        {
+          "step": 525,
+          "joint_mae_rad": 0.7247626806412716,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.96650523077207,
+          "fallen": false
+        },
+        {
+          "step": 526,
+          "joint_mae_rad": 0.7243347962379496,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.65267386694794,
+          "fallen": false
+        },
+        {
+          "step": 527,
+          "joint_mae_rad": 0.724520261009554,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.29098499113928,
+          "fallen": false
+        },
+        {
+          "step": 528,
+          "joint_mae_rad": 0.7238513820796759,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.78186237559393,
+          "fallen": false
+        },
+        {
+          "step": 529,
+          "joint_mae_rad": 0.7234661525416368,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.37831318036172,
+          "fallen": false
+        },
+        {
+          "step": 530,
+          "joint_mae_rad": 0.7228138741774659,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.24777111547715,
+          "fallen": false
+        },
+        {
+          "step": 531,
+          "joint_mae_rad": 0.7214797042869184,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.27017582372272,
+          "fallen": false
+        },
+        {
+          "step": 532,
+          "joint_mae_rad": 0.7190274737438532,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 180.00487959269137,
+          "fallen": false
+        },
+        {
+          "step": 533,
+          "joint_mae_rad": 0.7162877586810543,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 179.61523741541131,
+          "fallen": false
+        },
+        {
+          "step": 534,
+          "joint_mae_rad": 0.7132713716283263,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 179.17835733097655,
+          "fallen": false
+        },
+        {
+          "step": 535,
+          "joint_mae_rad": 0.7098352916104684,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 178.2789434224437,
+          "fallen": false
+        },
+        {
+          "step": 536,
+          "joint_mae_rad": 0.7062362340560389,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 177.4230680266746,
+          "fallen": false
+        },
+        {
+          "step": 537,
+          "joint_mae_rad": 0.7028146866304459,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 176.4742696595769,
+          "fallen": false
+        },
+        {
+          "step": 538,
+          "joint_mae_rad": 0.699036428016659,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 175.1714581785282,
+          "fallen": false
+        },
+        {
+          "step": 539,
+          "joint_mae_rad": 0.6960195967408102,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 173.97890618582554,
+          "fallen": false
+        },
+        {
+          "step": 540,
+          "joint_mae_rad": 0.6928359682125896,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 172.72840320677244,
+          "fallen": false
+        },
+        {
+          "step": 541,
+          "joint_mae_rad": 0.6890328994630996,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 171.42398832696023,
+          "fallen": false
+        },
+        {
+          "step": 542,
+          "joint_mae_rad": 0.6860087548562493,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 170.5320572174571,
+          "fallen": false
+        },
+        {
+          "step": 543,
+          "joint_mae_rad": 0.6828817160432407,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 169.5050711895849,
+          "fallen": false
+        },
+        {
+          "step": 544,
+          "joint_mae_rad": 0.6798356014472727,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 168.52134717199294,
+          "fallen": false
+        },
+        {
+          "step": 545,
+          "joint_mae_rad": 0.6784043470843869,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.96711602522166,
+          "fallen": false
+        },
+        {
+          "step": 546,
+          "joint_mae_rad": 0.6783941858285188,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.63456622529702,
+          "fallen": false
+        },
+        {
+          "step": 547,
+          "joint_mae_rad": 0.6789027407632932,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.47254201498433,
+          "fallen": false
+        },
+        {
+          "step": 548,
+          "joint_mae_rad": 0.6805040149473843,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.4921103509754,
+          "fallen": false
+        },
+        {
+          "step": 549,
+          "joint_mae_rad": 0.6838499135617551,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 168.07475947297533,
+          "fallen": false
+        },
+        {
+          "step": 550,
+          "joint_mae_rad": 0.6894279104296978,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 169.32451115669755,
+          "fallen": false
+        },
+        {
+          "step": 551,
+          "joint_mae_rad": 0.6953727056949908,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 170.97515693989257,
+          "fallen": false
+        },
+        {
+          "step": 552,
+          "joint_mae_rad": 0.7026866692962436,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 172.78201870583734,
+          "fallen": false
+        },
+        {
+          "step": 553,
+          "joint_mae_rad": 0.7096515434700794,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 174.63105490467322,
+          "fallen": false
+        },
+        {
+          "step": 554,
+          "joint_mae_rad": 0.717788011199778,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 176.45674336475975,
+          "fallen": false
+        },
+        {
+          "step": 555,
+          "joint_mae_rad": 0.7277053694168337,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 178.31617027287552,
+          "fallen": false
+        },
+        {
+          "step": 556,
+          "joint_mae_rad": 0.7364849412984084,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 179.95222009494105,
+          "fallen": false
+        },
+        {
+          "step": 557,
+          "joint_mae_rad": 0.7447058469485658,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.38140113536286,
+          "fallen": false
+        },
+        {
+          "step": 558,
+          "joint_mae_rad": 0.7522843025629008,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 182.7287476797157,
+          "fallen": false
+        },
+        {
+          "step": 559,
+          "joint_mae_rad": 0.7587885798295714,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 184.0271597812416,
+          "fallen": false
+        },
+        {
+          "step": 560,
+          "joint_mae_rad": 0.7654324502225375,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 185.2794770207778,
+          "fallen": false
+        },
+        {
+          "step": 561,
+          "joint_mae_rad": 0.7713472456862038,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 186.3270156230955,
+          "fallen": true
+        },
+        {
+          "step": 562,
+          "joint_mae_rad": 0.7745861146676084,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 187.044164711538,
+          "fallen": true
+        },
+        {
+          "step": 563,
+          "joint_mae_rad": 0.777111546191103,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 187.08732622386214,
+          "fallen": true
+        },
+        {
+          "step": 564,
+          "joint_mae_rad": 0.7769014513622572,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 186.3913023647542,
+          "fallen": true
+        },
+        {
+          "step": 565,
+          "joint_mae_rad": 0.7709424941734443,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 184.7809825487052,
+          "fallen": true
+        },
+        {
+          "step": 566,
+          "joint_mae_rad": 0.7567623395308161,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 181.09864005822578,
+          "fallen": true
+        },
+        {
+          "step": 567,
+          "joint_mae_rad": 0.7340555569428354,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 175.327481469253,
+          "fallen": true
+        },
+        {
+          "step": 568,
+          "joint_mae_rad": 0.7001702477604309,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 167.43819538247465,
+          "fallen": true
+        },
+        {
+          "step": 569,
+          "joint_mae_rad": 0.6599027501244709,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 157.01754896378148,
+          "fallen": true
+        },
+        {
+          "step": 570,
+          "joint_mae_rad": 0.6051751977559494,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 143.94951853113886,
+          "fallen": true
+        },
+        {
+          "step": 571,
+          "joint_mae_rad": 0.5371361328445944,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 130.05672976394456,
+          "fallen": true
+        },
+        {
+          "step": 572,
+          "joint_mae_rad": 0.4635219032422815,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 116.20966059268713,
+          "fallen": true
+        },
+        {
+          "step": 573,
+          "joint_mae_rad": 0.3846549410460124,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 101.53842440682028,
+          "fallen": true
+        },
+        {
+          "step": 574,
+          "joint_mae_rad": 0.316288340754155,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 86.14345144071497,
+          "fallen": true
+        },
+        {
+          "step": 575,
+          "joint_mae_rad": 0.2850916501296007,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 73.96894957456614,
+          "fallen": true
+        },
+        {
+          "step": 576,
+          "joint_mae_rad": 0.2880488999797891,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 62.02705392278397,
+          "fallen": true
+        },
+        {
+          "step": 577,
+          "joint_mae_rad": 0.30230943020695594,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 51.09952720923587,
+          "fallen": true
+        },
+        {
+          "step": 578,
+          "joint_mae_rad": 0.32720306463806165,
+          "worst_joint": "left_shoulder_pitch",
+          "worst_joint_deg": 42.10786969208365,
+          "fallen": true
+        },
+        {
+          "step": 579,
+          "joint_mae_rad": 0.3557320768662528,
+          "worst_joint": "left_hip_pitch",
+          "worst_joint_deg": 52.38279684761498,
+          "fallen": true
+        },
+        {
+          "step": 580,
+          "joint_mae_rad": 0.38581932323585827,
+          "worst_joint": "left_hip_pitch",
+          "worst_joint_deg": 59.910208116680984,
+          "fallen": true
+        },
+        {
+          "step": 581,
+          "joint_mae_rad": 0.4215722284409849,
+          "worst_joint": "left_hip_pitch",
+          "worst_joint_deg": 67.02276838203412,
+          "fallen": true
+        },
+        {
+          "step": 582,
+          "joint_mae_rad": 0.45867000529047186,
+          "worst_joint": "left_hip_pitch",
+          "worst_joint_deg": 73.48414222637824,
+          "fallen": true
+        },
+        {
+          "step": 583,
+          "joint_mae_rad": 0.4942546499834629,
+          "worst_joint": "left_hip_pitch",
+          "worst_joint_deg": 79.96612618324674,
+          "fallen": true
+        },
+        {
+          "step": 584,
+          "joint_mae_rad": 0.5266508802901585,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 87.76056169004862,
+          "fallen": true
+        },
+        {
+          "step": 585,
+          "joint_mae_rad": 0.5561782268368307,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 93.43398422939946,
+          "fallen": true
+        },
+        {
+          "step": 586,
+          "joint_mae_rad": 0.5794552467900012,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 97.64843738507696,
+          "fallen": true
+        },
+        {
+          "step": 587,
+          "joint_mae_rad": 0.6006043208413057,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 101.52536801666407,
+          "fallen": true
+        },
+        {
+          "step": 588,
+          "joint_mae_rad": 0.6187151627299616,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 105.43134468674319,
+          "fallen": true
+        },
+        {
+          "step": 589,
+          "joint_mae_rad": 0.6380491628338634,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 109.49755610593645,
+          "fallen": true
+        },
+        {
+          "step": 590,
+          "joint_mae_rad": 0.658377170978684,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 113.64552033078589,
+          "fallen": true
+        },
+        {
+          "step": 591,
+          "joint_mae_rad": 0.6741795021513902,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 117.61142792825494,
+          "fallen": true
+        },
+        {
+          "step": 592,
+          "joint_mae_rad": 0.6853896990259072,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 121.06951276592277,
+          "fallen": true
+        },
+        {
+          "step": 593,
+          "joint_mae_rad": 0.6946574940077821,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 124.16157748415631,
+          "fallen": true
+        },
+        {
+          "step": 594,
+          "joint_mae_rad": 0.7058957491495085,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 127.43026968797885,
+          "fallen": true
+        },
+        {
+          "step": 595,
+          "joint_mae_rad": 0.7164812090351269,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 130.79237535225565,
+          "fallen": true
+        },
+        {
+          "step": 596,
+          "joint_mae_rad": 0.7251923127703792,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 134.00886670259865,
+          "fallen": true
+        },
+        {
+          "step": 597,
+          "joint_mae_rad": 0.7330979069988411,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 137.2116544931637,
+          "fallen": true
+        },
+        {
+          "step": 598,
+          "joint_mae_rad": 0.7413170740490274,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 140.44308956768958,
+          "fallen": true
+        },
+        {
+          "step": 599,
+          "joint_mae_rad": 0.7510215151704874,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 143.67179587335332,
+          "fallen": true
+        },
+        {
+          "step": 600,
+          "joint_mae_rad": 0.7613450102546196,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 146.91325028622566,
+          "fallen": true
+        },
+        {
+          "step": 601,
+          "joint_mae_rad": 0.7726665578855715,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 150.22579177666225,
+          "fallen": true
+        },
+        {
+          "step": 602,
+          "joint_mae_rad": 0.7825139621382637,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 153.4391105941861,
+          "fallen": true
+        },
+        {
+          "step": 603,
+          "joint_mae_rad": 0.7912371145766092,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 156.4673988996806,
+          "fallen": true
+        },
+        {
+          "step": 604,
+          "joint_mae_rad": 0.7994350863041545,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 159.4661391908114,
+          "fallen": true
+        },
+        {
+          "step": 605,
+          "joint_mae_rad": 0.806290573305119,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 162.4911480065444,
+          "fallen": true
+        },
+        {
+          "step": 606,
+          "joint_mae_rad": 0.8116865935715857,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 165.43099214681624,
+          "fallen": true
+        },
+        {
+          "step": 607,
+          "joint_mae_rad": 0.8160482808297531,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 167.91340678604723,
+          "fallen": true
+        },
+        {
+          "step": 608,
+          "joint_mae_rad": 0.8195669406975155,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 169.35033148269244,
+          "fallen": true
+        },
+        {
+          "step": 609,
+          "joint_mae_rad": 0.8218255490413766,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 170.0085423683265,
+          "fallen": true
+        },
+        {
+          "step": 610,
+          "joint_mae_rad": 0.8238057492595745,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 170.16406142558643,
+          "fallen": true
+        },
+        {
+          "step": 611,
+          "joint_mae_rad": 0.8246584374574145,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 169.87734050865748,
+          "fallen": true
+        },
+        {
+          "step": 612,
+          "joint_mae_rad": 0.8240769758129473,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 169.32091997669497,
+          "fallen": true
+        },
+        {
+          "step": 613,
+          "joint_mae_rad": 0.8242004981741101,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 168.79178756050274,
+          "fallen": true
+        },
+        {
+          "step": 614,
+          "joint_mae_rad": 0.8247466201894662,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 168.24855778666412,
+          "fallen": true
+        },
+        {
+          "step": 615,
+          "joint_mae_rad": 0.8254560399254836,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 167.41294076844358,
+          "fallen": true
+        },
+        {
+          "step": 616,
+          "joint_mae_rad": 0.824559616703124,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 166.01582968576403,
+          "fallen": true
+        },
+        {
+          "step": 617,
+          "joint_mae_rad": 0.8238244589871065,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 164.4334407964491,
+          "fallen": true
+        },
+        {
+          "step": 618,
+          "joint_mae_rad": 0.8238225800449633,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 162.82153251408164,
+          "fallen": true
+        },
+        {
+          "step": 619,
+          "joint_mae_rad": 0.823727268709912,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 161.285884273139,
+          "fallen": true
+        },
+        {
+          "step": 620,
+          "joint_mae_rad": 0.8231739676532247,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 159.73269309440244,
+          "fallen": true
+        },
+        {
+          "step": 621,
+          "joint_mae_rad": 0.8217284868535885,
+          "worst_joint": "right_shoulder_pitch",
+          "worst_joint_deg": 158.30230546248865,
+          "fallen": true
+        }
+      ],
+      "falls": null,
+      "first_fall": null,
+      "completed": null,
+      "joint_mae_rad_mean": null
+    }
+  ]
+}

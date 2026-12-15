@@ -1,0 +1,257 @@
+[2026-12-15 01:29:58] pipeline start (pid 11): motion=hiphop_dance smoke=200 num_envs=2048 budget=28800s
+[2026-12-15 01:29:58] [A] tools/set_up.sh (pinned BAM, --skip-retarget, TUNA) -> wsl_setup.log
+[2026-12-15 01:30:12] [A] set_up.sh OK
+[2026-12-15 01:30:12] [B] doctor --require-bam -> doctor.log
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "mass_kg": 1.111,
+  "dof": 19,
+  "bam_api_compatible": true,
+    "mujoco-warp": "3.8.1",
+    "warp-lang": "1.12.0",
+    "mjlab": "1.3.0",
+    "rsl-rl-lib": "5.0.1",
+    "better-actuator-models": "1.0.1"
+[2026-12-15 01:30:16] [B] doctor OK
+[2026-12-15 01:30:16] [C] dry-run -> dryrun.log
+[train] 动作名称 : hiphop_dance
+[train] 动作文件 : /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz
+[train] 输出目录 : /root/mozi_rl/rl/runs/hiphop_dance/20261215_013016
+[train] 训练配置 : recipe=gencoord-moziv1, cyclic=True, num_envs=2048, iterations=10000, buffer=500, policy_bs=2048
+[train] 延迟/故障: delay=4..12 substeps (16..48 ms, nominal=6/24 ms @ 25%), WM K=4, drop=0.12, skip=0.05, imu_lag<=1, jvel_lag<=0, jvel_scale=(0.95, 1.05), yaw_drift=+-0.35rad, vin=(7.2, 8.5)
+[INFO] SuperMimic configuration validated (dry-run): /root/mozi_rl/rl/runs/hiphop_dance/20261215_013016
+[2026-12-15 01:30:24] [C] dry-run OK
+[2026-12-15 01:30:24] [D] smoke: 200 iters, 2048 envs -> smoke.log (+ vram_smoke.log)
+[2026-12-15 09:31:59] pipeline start (pid 16): motion=hiphop_dance smoke=200 num_envs=2048 budget=28800s
+[2026-12-15 09:31:59] [B] doctor --require-bam -> doctor.log
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4070",
+  "mass_kg": 1.111,
+  "dof": 19,
+  "bam_api_compatible": true,
+    "mujoco-warp": "3.8.1",
+    "warp-lang": "1.12.0",
+    "mjlab": "1.3.0",
+    "rsl-rl-lib": "5.0.1",
+    "better-actuator-models": "1.0.1"
+[2026-12-15 09:32:07] [B] doctor OK
+[2026-12-15 09:32:07] [C] dry-run -> dryrun.log
+[train] 动作名称 : hiphop_dance
+[train] 动作文件 : /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz
+[train] 输出目录 : /root/mozi_rl/rl/runs/hiphop_dance/20261215_093207
+[train] 训练配置 : recipe=gencoord-moziv1, cyclic=True, num_envs=2048, iterations=10000, buffer=500, policy_bs=2048
+[train] 延迟/故障: delay=4..12 substeps (16..48 ms, nominal=6/24 ms @ 25%), WM K=4, drop=0.12, skip=0.05, imu_lag<=1, jvel_lag<=0, jvel_scale=(0.95, 1.05), yaw_drift=+-0.35rad, vin=(7.2, 8.5)
+[INFO] SuperMimic configuration validated (dry-run): /root/mozi_rl/rl/runs/hiphop_dance/20261215_093207
+[2026-12-15 09:32:15] [C] dry-run OK
+[2026-12-15 09:32:15] [D] smoke: 200 iters, 2048 envs -> smoke.log (+ vram_smoke.log)
+[2026-12-15 09:37:30] [D] smoke OK: run=/root/mozi_rl/rl/runs/hiphop_dance/20261215_093216 steady=0.0918s/iter peak_vram=10155MiB
+[2026-12-15 09:37:30] [E] full single-motion run: hiphop_dance iterations=10000 (steady 0.0918s/iter => ~0.3h)
+[2026-12-15 09:37:30] [single] train: mode=npz motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=10000 num_envs=2048 pid=12526
+[2026-12-15 09:53:24] [single] train OK: /root/mozi_rl/rl/runs/hiphop_dance/20261215_093730
+[2026-12-15 09:53:24] [single] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_single.log
+[2026-12-15 09:53:40] [single] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 09:53:40] [single] chain done
+[2026-12-15 09:53:40] [F] queued job #1: manifest /root/mozi_data/manifests/train_v11_9.json 10000 2048
+[2026-12-15 09:53:40] [queue1] train: mode=manifest motion=/root/mozi_data/manifests/train_v11_9.json iters=10000 num_envs=2048 pid=13306
+[2026-12-15 10:12:16] [queue1] train OK: /root/mozi_rl/rl/runs/train_v11_9/20261215_095341
+[2026-12-15 10:12:16] [queue1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_queue1.log
+[2026-12-15 10:12:33] [queue1] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 10:12:33] [queue1] chain done
+[2026-12-15 10:12:33] [F] queued job #2: npz /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 8000 2048
+[2026-12-15 10:12:33] [queue2] train: mode=npz motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=8000 num_envs=2048 pid=22414
+[2026-12-15 10:25:22] [queue2] train OK: /root/mozi_rl/rl/runs/hiphop_dance/20261215_101233
+[2026-12-15 10:25:22] [queue2] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_queue2.log
+[2026-12-15 10:25:39] [queue2] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 10:25:39] [queue2] chain done
+[2026-12-15 10:25:39] [F] queued job #3: npz /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 5000 2048
+[2026-12-15 10:25:39] [queue3] train: mode=npz motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=5000 num_envs=2048 pid=27427
+[2026-12-15 10:33:48] [queue3] train OK: /root/mozi_rl/rl/runs/hiphop_dance/20261215_102539
+[2026-12-15 10:33:48] [queue3] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_queue3.log
+[2026-12-15 10:34:05] [queue3] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 10:34:05] [queue3] chain done
+[2026-12-15 10:34:05] [F] queued job #4: npz /root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz 10000 2048
+[2026-12-15 10:34:05] [queue4] train: mode=npz motion=/root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz iters=10000 num_envs=2048 pid=30410
+[2026-12-15 10:53:17] [queue4] train OK: /root/mozi_rl/rl/runs/jazz_dance/20261215_103405
+[2026-12-15 10:53:17] [queue4] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_queue4.log
+[2026-12-15 10:53:35] [queue4] stress not passed (rc=1): Summary: 11/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 10:53:35] [queue4] chain done
+[2026-12-15 10:53:35] [F] queued job #5: npz /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 10:53:36] [queue5] train: mode=npz motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=33266
+[2026-12-15 11:21:40] queue runner start (pid 11): queue=train_queue_resume.txt state=queue_state.txt
+[2026-12-15 11:21:40] [queue] job #1 -> tag=freestyle_dance_10000 : npz /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 11:21:40] [freestyle_dance_10000] train: mode=npz motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=35
+[2026-12-15 11:37:33] [freestyle_dance_10000] train OK: /root/mozi_rl/rl/runs/freestyle_dance/20261215_112141
+[2026-12-15 11:37:33] [freestyle_dance_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_freestyle_dance_10000.log
+[2026-12-15 11:37:50] [freestyle_dance_10000] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 11:37:50] [freestyle_dance_10000] chain done
+[2026-12-15 11:37:50] [queue] job #2 -> tag=waacking_dance_10000 : npz /root/mozi_data/motions_v11/waacking_dance/waacking_dance.npz 10000 2048
+[2026-12-15 11:37:50] [waacking_dance_10000] train: mode=npz motion=/root/mozi_data/motions_v11/waacking_dance/waacking_dance.npz iters=10000 num_envs=2048 pid=497
+[2026-12-15 11:56:06] [waacking_dance_10000] train OK: /root/mozi_rl/rl/runs/waacking_dance/20261215_113750
+[2026-12-15 11:56:06] [waacking_dance_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_waacking_dance_10000.log
+[2026-12-15 11:56:23] [waacking_dance_10000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 11:56:23] [waacking_dance_10000] chain done
+[2026-12-15 11:56:23] [queue] job #3 -> tag=popping_dance_10000 : npz /root/mozi_data/motions_v11/popping_dance/popping_dance.npz 10000 2048
+[2026-12-15 11:56:23] [popping_dance_10000] train: mode=npz motion=/root/mozi_data/motions_v11/popping_dance/popping_dance.npz iters=10000 num_envs=2048 pid=1513
+[2026-12-15 12:14:27] [popping_dance_10000] train OK: /root/mozi_rl/rl/runs/popping_dance/20261215_115623
+[2026-12-15 12:14:27] [popping_dance_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_popping_dance_10000.log
+[2026-12-15 12:14:44] [popping_dance_10000] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 12:14:44] [popping_dance_10000] chain done
+[2026-12-15 12:14:44] [queue] job #4 -> tag=gouxiong_duosuomao_10000 : npz /root/mozi_data/motions_v11/gouxiong_duosuomao/gouxiong_duosuomao.npz 10000 2048
+[2026-12-15 12:14:44] [gouxiong_duosuomao_10000] train: mode=npz motion=/root/mozi_data/motions_v11/gouxiong_duosuomao/gouxiong_duosuomao.npz iters=10000 num_envs=2048 pid=2535
+[2026-12-15 12:33:05] [gouxiong_duosuomao_10000] train OK: /root/mozi_rl/rl/runs/gouxiong_duosuomao/20261215_121444
+[2026-12-15 12:33:05] [gouxiong_duosuomao_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_gouxiong_duosuomao_10000.log
+[2026-12-15 12:33:22] [gouxiong_duosuomao_10000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 12:33:22] [gouxiong_duosuomao_10000] chain done
+[2026-12-15 12:33:22] [queue] job #5 -> tag=langzi_tiqiu_10000 : npz /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 10000 2048
+[2026-12-15 12:33:22] [langzi_tiqiu_10000] train: mode=npz motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=10000 num_envs=2048 pid=10859
+[2026-12-15 12:51:54] [langzi_tiqiu_10000] train OK: /root/mozi_rl/rl/runs/langzi_tiqiu/20261215_123322
+[2026-12-15 12:51:54] [langzi_tiqiu_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_langzi_tiqiu_10000.log
+[2026-12-15 12:52:11] [langzi_tiqiu_10000] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 12:52:11] [langzi_tiqiu_10000] chain done
+[2026-12-15 12:52:11] [queue] job #6 -> tag=shanshenbu_10000 : npz /root/mozi_data/motions_v11/shanshenbu/shanshenbu.npz 10000 2048
+[2026-12-15 12:52:11] [shanshenbu_10000] train: mode=npz motion=/root/mozi_data/motions_v11/shanshenbu/shanshenbu.npz iters=10000 num_envs=2048 pid=13179
+[2026-12-15 13:10:40] [shanshenbu_10000] train OK: /root/mozi_rl/rl/runs/shanshenbu/20261215_125211
+[2026-12-15 13:10:40] [shanshenbu_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_shanshenbu_10000.log
+[2026-12-15 13:10:57] [shanshenbu_10000] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 13:10:57] [shanshenbu_10000] chain done
+[2026-12-15 13:10:57] [queue] job #7 -> tag=yaotouhuangnao_10000 : npz /root/mozi_data/motions_v11/yaotouhuangnao/yaotouhuangnao.npz 10000 2048
+[2026-12-15 13:10:58] [yaotouhuangnao_10000] train: mode=npz motion=/root/mozi_data/motions_v11/yaotouhuangnao/yaotouhuangnao.npz iters=10000 num_envs=2048 pid=17202
+[2026-12-15 13:29:17] [yaotouhuangnao_10000] train OK: /root/mozi_rl/rl/runs/yaotouhuangnao/20261215_131058
+[2026-12-15 13:29:17] [yaotouhuangnao_10000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_yaotouhuangnao_10000.log
+[2026-12-15 13:29:34] [yaotouhuangnao_10000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 13:29:34] [yaotouhuangnao_10000] chain done
+[2026-12-15 13:29:34] [queue] job #8 -> tag=train_v11_9_9000 : manifest /root/mozi_data/manifests/train_v11_9.json 9000 2048
+[2026-12-15 13:29:34] [train_v11_9_9000] train: mode=manifest motion=/root/mozi_data/manifests/train_v11_9.json iters=9000 num_envs=2048 pid=19898
+[2026-12-15 13:43:52] [train_v11_9_9000] train OK: /root/mozi_rl/rl/runs/train_v11_9/20261215_132934
+[2026-12-15 13:43:52] [train_v11_9_9000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_train_v11_9_9000.log
+[2026-12-15 13:44:08] [train_v11_9_9000] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 13:44:08] [train_v11_9_9000] chain done
+[2026-12-15 13:44:08] [queue] job #9 -> tag=jazz_dance_8000 : npz /root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz 8000 2048
+[2026-12-15 13:44:08] [jazz_dance_8000] train: mode=npz motion=/root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz iters=8000 num_envs=2048 pid=21848
+[2026-12-15 13:56:46] [jazz_dance_8000] train OK: /root/mozi_rl/rl/runs/jazz_dance/20261215_134408
+[2026-12-15 13:56:46] [jazz_dance_8000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_jazz_dance_8000.log
+[2026-12-15 13:57:02] [jazz_dance_8000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 13:57:02] [jazz_dance_8000] chain done
+[2026-12-15 13:57:02] [queue] job #10 -> tag=freestyle_dance_9000 : npz /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 9000 2048
+[2026-12-15 13:57:02] [freestyle_dance_9000] train: mode=npz motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=9000 num_envs=2048 pid=22322
+[2026-12-15 14:11:28] [freestyle_dance_9000] train OK: /root/mozi_rl/rl/runs/freestyle_dance/20261215_135703
+[2026-12-15 14:11:28] [freestyle_dance_9000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_freestyle_dance_9000.log
+[2026-12-15 14:11:44] [freestyle_dance_9000] stress not passed (rc=1): Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 14:11:44] [freestyle_dance_9000] chain done
+[2026-12-15 14:11:44] [queue] job #11 -> tag=popping_dance_5000 : npz /root/mozi_data/motions_v11/popping_dance/popping_dance.npz 5000 2048
+[2026-12-15 14:11:45] [popping_dance_5000] train: mode=npz motion=/root/mozi_data/motions_v11/popping_dance/popping_dance.npz iters=5000 num_envs=2048 pid=26094
+[2026-12-15 14:19:53] [popping_dance_5000] train OK: /root/mozi_rl/rl/runs/popping_dance/20261215_141145
+[2026-12-15 14:19:53] [popping_dance_5000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_popping_dance_5000.log
+[2026-12-15 14:20:10] [popping_dance_5000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 14:20:10] [popping_dance_5000] chain done
+[2026-12-15 14:20:10] [queue] job #12 -> tag=shanshenbu_9000 : npz /root/mozi_data/motions_v11/shanshenbu/shanshenbu.npz 9000 2048
+[2026-12-15 14:20:10] [shanshenbu_9000] train: mode=npz motion=/root/mozi_data/motions_v11/shanshenbu/shanshenbu.npz iters=9000 num_envs=2048 pid=26565
+[2026-12-15 14:35:07] queue runner start (pid 31586): queue=train_queue_seeds.txt state=queue_state_seeds.txt
+[2026-12-15 14:35:07] [queue] job #1 -> tag=none_0 : wait none 0 0
+[2026-12-15 14:35:07] [none_0] train: mode=wait motion=none iters=0 num_envs=0 pid=31610
+[2026-12-15 14:35:07] [none_0] train FAILED rc=2 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_none_0.log)
+[2026-12-15 14:35:07] [queue] job #2 -> tag=langzi_tiqiu_9000 : npz+--seed=1 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 9000 2048
+[2026-12-15 14:35:07] [langzi_tiqiu_9000] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=9000 num_envs=2048 pid=31661
+[2026-12-15 14:35:07] [langzi_tiqiu_9000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_langzi_tiqiu_9000.log)
+[2026-12-15 14:35:07] [queue] job #3 -> tag=langzi_tiqiu_8000 : npz+--seed=1 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 8000 2048
+[2026-12-15 14:35:08] [langzi_tiqiu_8000] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=8000 num_envs=2048 pid=31714
+[2026-12-15 14:35:08] [langzi_tiqiu_8000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_langzi_tiqiu_8000.log)
+[2026-12-15 14:35:08] [queue] job #4 -> tag=freestyle_dance_10000 : npz+--seed=1 /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 14:35:08] [freestyle_dance_10000] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=31767
+[2026-12-15 14:35:08] [freestyle_dance_10000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_freestyle_dance_10000.log)
+[2026-12-15 14:35:08] [queue] job #5 -> tag=freestyle_dance_10000 : npz+--seed=2 /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 14:35:08] [freestyle_dance_10000] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=31820
+[2026-12-15 14:35:09] [freestyle_dance_10000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_freestyle_dance_10000.log)
+[2026-12-15 14:35:09] [queue] job #6 -> tag=jazz_dance_8000 : npz+--seed=1 /root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz 8000 2048
+[2026-12-15 14:35:09] [jazz_dance_8000] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz iters=8000 num_envs=2048 pid=31873
+[2026-12-15 14:35:09] [jazz_dance_8000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_jazz_dance_8000.log)
+[2026-12-15 14:35:09] [queue] job #7 -> tag=hiphop_dance_8000 : npz+--seed=1 /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 8000 2048
+[2026-12-15 14:35:09] [hiphop_dance_8000] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=8000 num_envs=2048 pid=31926
+[2026-12-15 14:35:09] [hiphop_dance_8000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_hiphop_dance_8000.log)
+[2026-12-15 14:35:09] [queue] job #8 -> tag=hiphop_dance_8000 : npz+--seed=2 /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 8000 2048
+[2026-12-15 14:35:10] [hiphop_dance_8000] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=8000 num_envs=2048 pid=31979
+[2026-12-15 14:35:10] [hiphop_dance_8000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_hiphop_dance_8000.log)
+[2026-12-15 14:35:10] [queue] job #9 -> tag=train_v11_9_9000 : manifest+--seed=1 /root/mozi_data/manifests/train_v11_9.json 9000 2048
+[2026-12-15 14:35:10] [train_v11_9_9000] train: mode=manifest+--seed=1 motion=/root/mozi_data/manifests/train_v11_9.json iters=9000 num_envs=2048 pid=32032
+[2026-12-15 14:35:10] [train_v11_9_9000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_train_v11_9_9000.log)
+[2026-12-15 14:35:10] [queue] job #10 -> tag=train_v11_9_20000 : manifest /root/mozi_data/manifests/train_v11_9.json 20000 2048
+[2026-12-15 14:35:10] [train_v11_9_20000] train: mode=manifest motion=/root/mozi_data/manifests/train_v11_9.json iters=20000 num_envs=2048 pid=32085
+[2026-12-15 14:35:11] [train_v11_9_20000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_train_v11_9_20000.log)
+[2026-12-15 14:35:11] [queue] job #11 -> tag=langzi_tiqiu_10000 : npz+--seed=2 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 10000 2048
+[2026-12-15 14:35:11] [langzi_tiqiu_10000] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=10000 num_envs=2048 pid=32138
+[2026-12-15 14:35:11] [langzi_tiqiu_10000] train FAILED rc=1 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_langzi_tiqiu_10000.log)
+[2026-12-15 14:35:11] [queue] job #12 -> tag=none_0 : finalize none 0 0
+[2026-12-15 14:35:11] [none_0] train: mode=finalize motion=none iters=0 num_envs=0 pid=32191
+[2026-12-15 14:35:11] [none_0] train FAILED rc=2 run_dir=none (see /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/train_none_0.log)
+[2026-12-15 14:35:11] queue runner finished
+[2026-12-15 14:39:48] [shanshenbu_9000] train OK: /root/mozi_rl/rl/runs/shanshenbu/20261215_142010
+[2026-12-15 14:39:48] [shanshenbu_9000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_shanshenbu_9000.log
+[2026-12-15 14:40:05] [shanshenbu_9000] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 14:40:05] [shanshenbu_9000] chain done
+[2026-12-15 14:40:05] queue runner finished
+[2026-12-15 14:41:04] queue runner 2 start (pid 11): queue=train_queue_seeds.txt state=queue_state_seeds.txt
+[2026-12-15 14:41:04] [queue2] job #1 -> tag=none_0 : wait none 0 0
+[2026-12-15 14:41:05] [queue2] waiting for the first queue to finish (queue_finished.flag)
+[2026-12-15 14:41:05] [queue2] first queue finished; stage-two training jobs start now
+[2026-12-15 14:41:05] [queue2] job #2 -> tag=langzi_tiqiu_9000_seed1 : npz+--seed=1 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 9000 2048
+[2026-12-15 14:41:05] [langzi_tiqiu_9000_seed1] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=9000 num_envs=2048 pid=70
+[2026-12-15 15:01:56] [langzi_tiqiu_9000_seed1] train OK: /root/mozi_rl/rl/runs/langzi_tiqiu/20261215_144106
+[2026-12-15 15:01:56] [langzi_tiqiu_9000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_langzi_tiqiu_9000_seed1.log
+[2026-12-15 15:02:16] [langzi_tiqiu_9000_seed1] stress not passed (rc=1): Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 15:02:29] [langzi_tiqiu_9000_seed1] chain done
+[2026-12-15 15:02:29] [queue2] job #3 -> tag=langzi_tiqiu_8000_seed1 : npz+--seed=1 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 8000 2048
+[2026-12-15 15:02:29] [langzi_tiqiu_8000_seed1] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=8000 num_envs=2048 pid=778
+[2026-12-15 15:20:52] [langzi_tiqiu_8000_seed1] train OK: /root/mozi_rl/rl/runs/langzi_tiqiu/20261215_150229
+[2026-12-15 15:20:52] [langzi_tiqiu_8000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_langzi_tiqiu_8000_seed1.log
+[2026-12-15 15:21:11] [langzi_tiqiu_8000_seed1] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 15:21:24] [langzi_tiqiu_8000_seed1] chain done
+[2026-12-15 15:21:24] [queue2] job #4 -> tag=freestyle_dance_10000_seed1 : npz+--seed=1 /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 15:21:24] [freestyle_dance_10000_seed1] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=1486
+[2026-12-15 15:44:28] [freestyle_dance_10000_seed1] train OK: /root/mozi_rl/rl/runs/freestyle_dance/20261215_152124
+[2026-12-15 15:44:28] [freestyle_dance_10000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_freestyle_dance_10000_seed1.log
+[2026-12-15 15:44:47] [freestyle_dance_10000_seed1] stress not passed (rc=1): Summary: 0/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 15:45:00] [freestyle_dance_10000_seed1] chain done
+[2026-12-15 15:45:00] [queue2] job #5 -> tag=freestyle_dance_10000_seed2 : npz+--seed=2 /root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz 10000 2048
+[2026-12-15 15:45:00] [freestyle_dance_10000_seed2] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/freestyle_dance/freestyle_dance.npz iters=10000 num_envs=2048 pid=2207
+[2026-12-15 16:08:04] [freestyle_dance_10000_seed2] train OK: /root/mozi_rl/rl/runs/freestyle_dance/20261215_154501
+[2026-12-15 16:08:04] [freestyle_dance_10000_seed2] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_freestyle_dance_10000_seed2.log
+[2026-12-15 16:08:23] [freestyle_dance_10000_seed2] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 16:08:36] [freestyle_dance_10000_seed2] chain done
+[2026-12-15 16:08:36] [queue2] job #6 -> tag=jazz_dance_8000_seed1 : npz+--seed=1 /root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz 8000 2048
+[2026-12-15 16:08:36] [jazz_dance_8000_seed1] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/jazz_dance/jazz_dance.npz iters=8000 num_envs=2048 pid=2938
+[2026-12-15 16:26:49] [jazz_dance_8000_seed1] train OK: /root/mozi_rl/rl/runs/jazz_dance/20261215_160837
+[2026-12-15 16:26:49] [jazz_dance_8000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_jazz_dance_8000_seed1.log
+[2026-12-15 16:27:09] [jazz_dance_8000_seed1] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 16:27:23] [jazz_dance_8000_seed1] chain done
+[2026-12-15 16:27:23] [queue2] job #7 -> tag=hiphop_dance_8000_seed1 : npz+--seed=1 /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 8000 2048
+[2026-12-15 16:27:23] [hiphop_dance_8000_seed1] train: mode=npz+--seed=1 motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=8000 num_envs=2048 pid=3676
+[2026-12-15 16:46:05] [hiphop_dance_8000_seed1] train OK: /root/mozi_rl/rl/runs/hiphop_dance/20261215_162724
+[2026-12-15 16:46:05] [hiphop_dance_8000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_hiphop_dance_8000_seed1.log
+[2026-12-15 16:46:24] [hiphop_dance_8000_seed1] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 16:46:39] [hiphop_dance_8000_seed1] chain done
+[2026-12-15 16:46:39] [queue2] job #8 -> tag=hiphop_dance_8000_seed2 : npz+--seed=2 /root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz 8000 2048
+[2026-12-15 16:46:39] [hiphop_dance_8000_seed2] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/hiphop_dance/hiphop_dance.npz iters=8000 num_envs=2048 pid=4424
+[2026-12-15 17:05:23] [hiphop_dance_8000_seed2] train OK: /root/mozi_rl/rl/runs/hiphop_dance/20261215_164639
+[2026-12-15 17:05:23] [hiphop_dance_8000_seed2] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_hiphop_dance_8000_seed2.log
+[2026-12-15 17:05:42] [hiphop_dance_8000_seed2] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 17:05:57] [hiphop_dance_8000_seed2] chain done
+[2026-12-15 17:05:57] [queue2] job #9 -> tag=train_v11_9_9000_seed1 : manifest+--seed=1 /root/mozi_data/manifests/train_v11_9.json 9000 2048
+[2026-12-15 17:05:57] [train_v11_9_9000_seed1] train: mode=manifest+--seed=1 motion=/root/mozi_data/manifests/train_v11_9.json iters=9000 num_envs=2048 pid=5182
+[2026-12-15 17:26:44] [train_v11_9_9000_seed1] train OK: /root/mozi_rl/rl/runs/train_v11_9/20261215_170557
+[2026-12-15 17:26:44] [train_v11_9_9000_seed1] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_train_v11_9_9000_seed1.log
+[2026-12-15 17:27:03] [train_v11_9_9000_seed1] stress not passed (rc=1): Summary: 12/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 17:27:19] [train_v11_9_9000_seed1] chain done
+[2026-12-15 17:27:19] [queue2] job #10 -> tag=train_v11_9_20000 : manifest /root/mozi_data/manifests/train_v11_9.json 20000 2048
+[2026-12-15 17:27:19] [train_v11_9_20000] train: mode=manifest motion=/root/mozi_data/manifests/train_v11_9.json iters=20000 num_envs=2048 pid=5947
+[2026-12-15 18:12:33] [train_v11_9_20000] train OK: /root/mozi_rl/rl/runs/train_v11_9/20261215_172720
+[2026-12-15 18:12:33] [train_v11_9_20000] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_train_v11_9_20000.log
+[2026-12-15 18:12:52] [train_v11_9_20000] stress not passed (rc=1): Summary: 11/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 18:13:09] [train_v11_9_20000] chain done
+[2026-12-15 18:13:09] [queue2] job #11 -> tag=langzi_tiqiu_10000_seed2 : npz+--seed=2 /root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz 10000 2048
+[2026-12-15 18:13:10] [langzi_tiqiu_10000_seed2] train: mode=npz+--seed=2 motion=/root/mozi_data/motions_v11/langzi_tiqiu/langzi_tiqiu.npz iters=10000 num_envs=2048 pid=6743
+[2026-12-15 18:36:03] [langzi_tiqiu_10000_seed2] train OK: /root/mozi_rl/rl/runs/langzi_tiqiu/20261215_181310
+[2026-12-15 18:36:03] [langzi_tiqiu_10000_seed2] stress gate -> /mnt/d/lmj_博士/02_RoboChampsim/_wsl_cache/stress_langzi_tiqiu_10000_seed2.log
+[2026-12-15 18:36:22] [langzi_tiqiu_10000_seed2] stress PASS: Summary: 13/13 scenarios passed (0 falls & no tracking collapse).
+[2026-12-15 18:36:40] [langzi_tiqiu_10000_seed2] chain done
+[2026-12-15 18:36:40] [queue2] job #12 -> tag=none_0 : finalize none 0 0
+[2026-12-15 18:36:40] [finalize] start: sweeps, held-out stress seeds, replays, summary, copy to D:
